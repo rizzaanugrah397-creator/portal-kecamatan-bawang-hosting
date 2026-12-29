@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Informasi Wilayah &amp; GIS Kecamatan Bawang • Kab. Banjarnegara</title>
+  <meta name="description" content="Portal resmi informasi wilayah dan peta GIS interaktif bertingkat 5 level Kecamatan Bawang, Kabupaten Banjarnegara, Jawa Tengah. Data nyata 18 desa, jaringan jalan, bangunan, dan fasilitas umum." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <div class="announcement-bar" id="announcement-bar" style="display:none">
+    <div class="container announcement-inner">
+      <span class="announcement-tag">Info Wilayah</span>
+      <span id="announcement-text"></span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">Kabupaten Banjarnegara • Jawa Tengah • Kode 33.04.05</div>
+          <h1>Portal Kecamatan Bawang</h1>
+          <p class="hero-desc" id="hero-desc">
+            Portal informasi wilayah dan sistem informasi geografis terpadu 18 desa Kecamatan Bawang, Kabupaten Banjarnegara — menyajikan data kependudukan, potensi desa, fasilitas pelayanan publik, dan peta interaktif bertingkat 5 level berbasis data spasial nyata.
+          </p>
+          <div class="hero-actions">
+            <a href="/peta" class="btn btn-gold">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+              Buka Peta GIS Interaktif
+            </a>
+            <a href="#desa-section" class="btn btn-outline-light">Jelajahi 18 Desa</a>
+            <a href="/direktori" class="btn btn-outline-light">Direktori Lokasi</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <span>SISTEM PETA GIS BERTINGKAT</span>
+            <span class="badge" style="background:rgba(16,185,129,0.2);color:#a7f3d0">5 Skala Zoom</span>
+          </div>
+          <p style="margin:0;font-size:13.5px;color:rgba(255,255,255,0.86)">
+            Saat peta dibuka, tampilan awal menyajikan kesatuan wilayah <strong>KECAMATAN BAWANG</strong> lalu membuka detail sesuai tingkat zoom:
+          </p>
+          <div class="hero-level-list">
+            <a href="/peta?level=1" class="hero-level-item"><span><strong>Level 1</strong> • Kecamatan Bawang</span><span>Zoom &le; 12</span></a>
+            <a href="/peta?level=2" class="hero-level-item"><span><strong>Level 2</strong> • Pembagian 18 Desa</span><span>Zoom 13–14</span></a>
+            <a href="/peta?level=3" class="hero-level-item"><span><strong>Level 3</strong> • Batas RW, Jalan Utama &amp; Sungai</span><span>Zoom 15</span></a>
+            <a href="/peta?level=4" class="hero-level-item"><span><strong>Level 4</strong> • Batas RT, Jalan Desa &amp; Lahan</span><span>Zoom 16</span></a>
+            <a href="/peta?level=5" class="hero-level-item"><span><strong>Level 5</strong> • Bangunan, Jalan Lingkungan &amp; Titik</span><span>Zoom 17–19</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live KPI Strip -->
+    <section class="kpi-wrapper">
+      <div class="container">
+        <div class="kpi-grid" id="kpi-grid">
+          <div class="kpi-card"><div class="kpi-label">Wilayah Administratif</div><div class="kpi-value" id="kpi-desa">18 Desa</div><div class="kpi-sub">Kec. Bawang (33.04.05)</div></div>
+          <div class="kpi-card"><div class="kpi-label">Jumlah Penduduk</div><div class="kpi-value" id="kpi-pop">67.137</div><div class="kpi-sub">Jiwa (Data GIS Wilayah)</div></div>
+          <div class="kpi-card gold-top"><div class="kpi-label">Luas Wilayah Total</div><div class="kpi-value" id="kpi-area">6.000,32 Ha</div><div class="kpi-sub">Terdiri dari 18 batas desa</div></div>
+          <div class="kpi-card"><div class="kpi-label">Bangunan Terpetakan</div><div class="kpi-value" id="kpi-bld">21.462</div><div class="kpi-sub">Poligon tapak bangunan</div></div>
+          <div class="kpi-card gold-top"><div class="kpi-label">Fasilitas &amp; Jaringan Jalan</div><div class="kpi-value" id="kpi-pts">381 Titik</div><div class="kpi-sub" id="kpi-road">327,16 km ruas jalan</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18 Desa Portal Section -->
+    <section class="section" id="desa-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Wilayah Administrasi</span>
+            <h2 class="section-title">18 Desa di Kecamatan Bawang</h2>
+            <p class="section-subtitle">Seluruh data penduduk, luas wilayah, bangunan, ruas jalan, dan sebaran fasilitas bersumber langsung dari basis data GIS dan repositori resmi terverifikasi.</p>
+          </div>
+          <a href="/peta?level=2" class="btn btn-outline btn-sm">Lihat Batas 18 Desa di Peta</a>
+        </div>
+
+        <div class="toolbar">
+          <input type="search" id="desa-search" class="input" placeholder="Cari nama desa atau potensi..." style="flex:1;min-width:230px" />
+          <select id="desa-sort" class="select">
+            <option value="nama">Urutkan: Nama Desa (A–Z)</option>
+            <option value="populasi">Penduduk Terbanyak</option>
+            <option value="luas">Wilayah Terluas</option>
+            <option value="points">Fasilitas Terpetakan Terbanyak</option>
+            <option value="bangunan">Bangunan Terbanyak</option>
+          </select>
+        </div>
+
+        <div class="cards-grid-3" id="villages-grid"></div>
+      </div>
+    </section>
+
+    <!-- Direktori Fasilitas & Potensi Section -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Pemerataan Data Lokasi</span>
+            <h2 class="section-title">Direktori Fasilitas Umum &amp; Kategori Peta</h2>
+            <p class="section-subtitle">Sebaran titik lokasi terverifikasi di seluruh 18 desa mencakup layanan pendidikan, kesehatan, pemerintahan, ibadah, ekonomi, kuliner, hingga wisata desa.</p>
+          </div>
+          <a href="/direktori" class="btn btn-primary btn-sm">Buka Direktori Lengkap</a>
+        </div>
+        <div class="cards-grid-4" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Layanan Masyarakat & Sekilas Potensi Wilayah -->
+    <section class="section">
+      <div class="container">
+        <div class="service-split">
+          <div class="card">
+            <span class="section-eyebrow">Pelayanan Publik</span>
+            <h3 style="margin:0 0 12px;color:var(--primary-800);font-size:21px">Layanan Wilayah &amp; Fasilitas Rujukan</h3>
+            <p style="font-size:14px;color:var(--text-muted);margin:0 0 16px" id="region-office-info">
+              Kantor Kecamatan Bawang melayani administrasi kependudukan, rekomendasi perizinan dasar, koordinasi pemerintahan desa, serta konsultasi layanan publik warga 18 desa.
+            </p>
+            <div style="display:grid;gap:10px;font-size:13.5px">
+              <div style="padding:11px 14px;background:var(--bg-page);border-radius:10px">
+                <strong>Pelayanan Kecamatan &amp; Jam Kerja</strong>
+                <div style="color:var(--text-muted)" id="region-hours">Senin–Kamis 07.30–15.30 WIB • Jumat 07.30–11.30 WIB</div>
+              </div>
+              <div style="padding:11px 14px;background:var(--bg-page);border-radius:10px">
+                <strong>Fasilitas Kesehatan Terpetakan</strong>
+                <div style="color:var(--text-muted)">RSI Banjarnegara (Desa Bawang), UPT Puskesmas Bawang 1 (Desa Bandingan), dan UPT Puskesmas Bawang 2 (Desa Wanadri).</div>
+              </div>
+              <div style="padding:11px 14px;background:var(--bg-page);border-radius:10px">
+                <strong>Keamanan &amp; Layanan Kecamatan</strong>
+                <div style="color:var(--text-muted)">Polsek Bawang (Bandingan), Koramil 10/Bawang &amp; KUA (Mantrianom), serta Korwilcam Dikpora (Gemuruh).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="section-eyebrow">Potensi Desa &amp; Geografi</span>
+            <h3 style="margin:0 0 12px;color:var(--primary-800);font-size:21px">Karakteristik &amp; Daya Tarik Kecamatan</h3>
+            <div style="display:grid;gap:10px;font-size:13.5px">
+              <div style="padding:11px 14px;border-left:3px solid var(--emerald-600);background:var(--bg-page);border-radius:0 10px 10px 0">
+                <strong>Pendidikan Menengah &amp; Pesantren</strong>
+                <div style="color:var(--text-muted)">Klaster pendidikan kabupaten di Pucang, Blambangan, Bandingan, dan Mantrianom (SMA N 1, SMK N 1 &amp; 2 Bawang, MAN 1, SMP N 1–5 Bawang, STAI Tanbihul Ghofilin).</div>
+              </div>
+              <div style="padding:11px 14px;border-left:3px solid var(--gold-500);background:var(--bg-page);border-radius:0 10px 10px 0">
+                <strong>Ekonomi Rakyat &amp; Pasar Desa</strong>
+                <div style="color:var(--text-muted)">Aktivitas perdagangan tradisional di Pasar Pucang, Pasar Wanadri, koridor jalan provinsi Bawang–Mantrianom–Binorong, serta UMKM Desa Gemuruh.</div>
+              </div>
+              <div style="padding:11px 14px;border-left:3px solid var(--primary-700);background:var(--bg-page);border-radius:0 10px 10px 0">
+                <strong>Wisata &amp; Bentang Alam</strong>
+                <div style="color:var(--text-muted)">Kawasan Bendungan Panglima Besar Soedirman (Mrica utara), Wisata D'Kuwondogiri (Blambangan), Desa Wisata Winong, Terowongan Suling (Gemuruh), hingga perbukitan Kebondalem–Watuurip.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berita & Pengumuman Section -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Kabar Wilayah</span>
+            <h2 class="section-title">Berita &amp; Pengumuman Terbaru</h2>
+            <p class="section-subtitle">Informasi resmi perkembangan wilayah, pembaruan data geospasial, dan rangkuman kabar dari portal resmi desa di Kecamatan Bawang.</p>
+          </div>
+          <a href="/berita" class="btn btn-outline btn-sm">Semua Berita</a>
+        </div>
+        <div class="cards-grid-3" id="news-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="news-modal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px">
+        <span class="badge badge-emerald" id="modal-news-cat">Berita</span>
+        <button class="btn btn-outline btn-sm" id="modal-close-btn">Tutup</button>
+      </div>
+      <h2 id="modal-news-title" style="margin:0 0 8px;color:var(--primary-800);font-size:22px"></h2>
+      <div id="modal-news-meta" style="font-size:12.5px;color:var(--text-light);margin-bottom:16px"></div>
+      <div id="modal-news-body" style="font-size:14.5px;line-height:1.75;color:var(--text-main);white-space:pre-line"></div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

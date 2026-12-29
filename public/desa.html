@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Desa • Portal Kecamatan Bawang</title>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Beranda</a> &rsaquo; <a href="/#desa-section">18 Desa</a> &rsaquo; <span id="bc-desa">Memuat...</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:8px">
+        <div>
+          <h1 id="desa-title">Desa ...</h1>
+          <div id="desa-tagline" style="color:rgba(255,255,255,0.86);font-size:15px">Kecamatan Bawang, Kabupaten Banjarnegara, Jawa Tengah</div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="/peta" id="btn-map-desa" class="btn btn-gold">Buka di Peta GIS Interaktif</a>
+          <select id="switch-desa-select" class="select" aria-label="Pindah ke desa lain"></select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- KPI Row -->
+      <div class="kpi-grid" style="margin-bottom:28px">
+        <div class="kpi-card"><div class="kpi-label">Kode Wilayah</div><div class="kpi-value" style="font-size:19px" id="d-kode">-</div><div class="kpi-sub">Kemendagri</div></div>
+        <div class="kpi-card"><div class="kpi-label">Jumlah Penduduk</div><div class="kpi-value" id="d-pop">-</div><div class="kpi-sub">Jiwa terdata</div></div>
+        <div class="kpi-card gold-top"><div class="kpi-label">Luas Wilayah</div><div class="kpi-value" id="d-area">-</div><div class="kpi-sub">Hektare (Ha)</div></div>
+        <div class="kpi-card"><div class="kpi-label">Tapak Bangunan</div><div class="kpi-value" id="d-bld">-</div><div class="kpi-sub">Poligon bangunan</div></div>
+        <div class="kpi-card gold-top"><div class="kpi-label">Akses Jalan &amp; Lokasi</div><div class="kpi-value" id="d-pts">-</div><div class="kpi-sub" id="d-road">-</div></div>
+      </div>
+
+      <div class="service-split" style="margin-bottom:28px">
+        <!-- Mini Boundary Map -->
+        <div class="card" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+          <div style="padding:14px 18px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center">
+            <strong style="color:var(--primary-800)">Peta Batas Wilayah &amp; Jaringan Jalan Desa</strong>
+            <a href="/peta" id="btn-map-detail-5" class="btn btn-primary btn-sm">Mode Detail Level 5</a>
+          </div>
+          <div id="desa-mini-map" style="height:360px;width:100%"></div>
+        </div>
+
+        <!-- Profile & Potential -->
+        <div class="card" style="display:grid;gap:14px;align-content:start">
+          <div>
+            <span class="section-eyebrow">Profil &amp; Gambaran Umum</span>
+            <h2 style="margin:0 0 8px;color:var(--primary-800);font-size:21px" id="d-prof-heading">Profil Wilayah</h2>
+            <p id="d-desc" style="margin:0;color:var(--text-muted);font-size:14px"></p>
+          </div>
+          <div style="padding:12px 14px;background:var(--bg-page);border-radius:10px;border-left:3px solid var(--emerald-600)">
+            <strong style="font-size:13px;color:var(--primary-800)">Potensi Unggulan Desa</strong>
+            <p id="d-potensi" style="margin:4px 0 0;font-size:13.5px;color:var(--text-muted)"></p>
+          </div>
+          <div style="padding:12px 14px;background:var(--bg-page);border-radius:10px;border-left:3px solid var(--gold-500)">
+            <strong style="font-size:13px;color:var(--primary-800)">Pembagian Dusun, RW &amp; RT</strong>
+            <p id="d-dusun" style="margin:4px 0 0;font-size:13.5px;color:var(--text-muted)"></p>
+          </div>
+          <div style="font-size:12px;color:var(--text-light)">
+            <strong>Sumber Referensi:</strong> <span id="d-source"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Road Breakdown + RW Breakdown -->
+      <div class="service-split" style="margin-bottom:28px">
+        <div class="card">
+          <span class="section-eyebrow">Aksesibilitas Wilayah</span>
+          <h3 style="margin:0 0 12px;color:var(--primary-800)">Rincian Panjang Jaringan Jalan</h3>
+          <div id="d-road-breakdown" style="display:grid;gap:8px"></div>
+        </div>
+        <div class="card">
+          <span class="section-eyebrow">Kewilayahan RW / RT</span>
+          <h3 style="margin:0 0 12px;color:var(--primary-800)">Ketersediaan Data RW &amp; RT</h3>
+          <div id="d-rw-breakdown"></div>
+        </div>
+      </div>
+
+      <!-- Facility Directory Table -->
+      <div class="card" style="margin-bottom:28px">
+        <div class="section-head" style="margin-bottom:14px">
+          <div>
+            <span class="section-eyebrow">Direktori Fasilitas Desa</span>
+            <h3 style="margin:0;color:var(--primary-800)">Lokasi &amp; Fasilitas Terpetakan</h3>
+          </div>
+          <input type="search" id="d-poi-filter" class="input" placeholder="Cari fasilitas di desa ini..." style="min-width:220px" />
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Nama Lokasi</th>
+                <th>Kategori</th>
+                <th>Jenis</th>
+                <th>Alamat / Keterangan</th>
+                <th>Sumber &amp; Status</th>
+              </tr>
+            </thead>
+            <tbody id="d-poi-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Unverified Schools Transparency Section -->
+      <div class="card" id="unv-schools-card" style="display:none;border-left:4px solid var(--gold-500)">
+        <span class="section-eyebrow" style="color:#92400e">Catatan Verifikasi Geospasial</span>
+        <h3 style="margin:0 0 8px;color:var(--primary-800)">Satuan Pendidikan Terdaftar (Koordinat Belum Terverifikasi di Batas Desa)</h3>
+        <p style="font-size:13.5px;color:var(--text-muted);margin:0 0 12px">
+          Sekolah berikut tercantum untuk desa ini pada referensi data Kemendikdasmen, namun koordinat bawaannya berada di luar batas poligon desa atau belum tersedia sehingga tidak ditampilkan sebagai pin peta palsu.
+        </p>
+        <div id="d-unv-list" style="display:grid;gap:8px"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/js/desa.js"></script>
+</body>
+</html>

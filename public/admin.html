@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Administrasi • Portal Kecamatan Bawang</title>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/css/portal.css" />
+  <style>
+    .admin-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .admin-tab { padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border-strong); background: #fff; font-weight: 700; font-size: 13.5px; cursor: pointer; color: var(--text-muted); }
+    .admin-tab.active { background: var(--primary-700); color: #fff; border-color: var(--primary-700); }
+    .form-grid { display: grid; gap: 12px; }
+    .form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 680px) { .form-grid-2 { grid-template-columns: 1fr; } }
+    .field label { display: block; font-size: 12.5px; font-weight: 700; color: var(--primary-800); margin-bottom: 4px; }
+    .field .input, .field .select, .field .textarea { width: 100%; }
+  </style>
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Beranda</a> &rsaquo; <span>Dashboard Admin</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <h1>Administrasi Portal &amp; Data GIS</h1>
+          <p style="margin:4px 0 0;color:rgba(255,255,255,0.85)">Pengelolaan berita, profil 18 desa, direktori fasilitas GIS, kategori titik lokasi, dan informasi wilayah (tersimpan di SQLite).</p>
+        </div>
+        <button class="btn btn-outline-light btn-sm" id="btn-logout" style="display:none">Keluar Admin</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Login View -->
+      <div id="admin-login-view" style="max-width:440px;margin:10px auto">
+        <div class="card">
+          <span class="section-eyebrow">Otentikasi Pengelola</span>
+          <h2 style="margin:0 0 8px;color:var(--primary-800)">Masuk Dashboard Admin</h2>
+          <p style="font-size:13px;color:var(--text-muted);margin:0 0 16px">
+            Perubahan data di dashboard ini langsung memperbarui Portal Berita, Profil Desa, dan Peta GIS Interaktif melalui basis data SQLite.
+          </p>
+          <form id="login-form" class="form-grid">
+            <div class="field">
+              <label for="login-user">Nama Pengguna</label>
+              <input type="text" id="login-user" class="input" required autocomplete="username" placeholder="admin" />
+            </div>
+            <div class="field">
+              <label for="login-pass">Kata Sandi</label>
+              <input type="password" id="login-pass" class="input" required autocomplete="current-password" placeholder="Masukkan kata sandi" />
+            </div>
+            <div id="login-error" style="color:var(--danger);font-size:13px;display:none"></div>
+            <button type="submit" class="btn btn-primary">Masuk Sekarang</button>
+          </form>
+          <div style="margin-top:14px;padding:10px 12px;background:var(--bg-page);border-radius:8px;font-size:12px;color:var(--text-muted)">
+            Akun bawaan pengelola: <code>admin</code> / <code>Bawang@2026</code> (kata sandi dapat diubah di tab Info Wilayah).
+          </div>
+        </div>
+      </div>
+
+      <!-- Authenticated Workspace -->
+      <div id="admin-workspace" style="display:none">
+        <div class="admin-tabs">
+          <button class="admin-tab active" data-atab="news">Berita &amp; Pengumuman</button>
+          <button class="admin-tab" data-atab="points">Direktori Fasilitas &amp; Titik GIS</button>
+          <button class="admin-tab" data-atab="villages">Informasi 18 Desa</button>
+          <button class="admin-tab" data-atab="categories">Kategori Point</button>
+          <button class="admin-tab" data-atab="region">Informasi Wilayah &amp; Akun</button>
+        </div>
+
+        <!-- TAB 1: BERITA -->
+        <section class="admin-pane" id="pane-news">
+          <div class="service-split">
+            <div class="card">
+              <h3 style="margin:0 0 14px;color:var(--primary-800)" id="news-form-title">Tambah Berita / Pengumuman</h3>
+              <form id="news-form" class="form-grid">
+                <input type="hidden" id="nf-id" />
+                <div class="field"><label>Judul Berita</label><input type="text" id="nf-judul" class="input" required /></div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Kategori</label>
+                    <select id="nf-kat" class="select">
+                      <option>Pengumuman Wilayah</option>
+                      <option>Pemerintahan Desa</option>
+                      <option>Sistem Informasi Wilayah</option>
+                      <option>Infrastruktur &amp; Akses</option>
+                      <option>Pendidikan &amp; Data Spasial</option>
+                      <option>Prestasi Wilayah</option>
+                      <option>Statistik Kependudukan</option>
+                    </select>
+                  </div>
+                  <div class="field"><label>Desa Terkait</label><select id="nf-desa" class="select"><option value="Semua Desa">Semua Desa</option></select></div>
+                </div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Tanggal Publikasi</label><input type="date" id="nf-tgl" class="input" /></div>
+                  <div class="field"><label>Sumber Berita</label><input type="text" id="nf-sumber" class="input" value="Admin Portal Kecamatan Bawang" /></div>
+                </div>
+                <div class="field"><label>Ringkasan Singkat</label><input type="text" id="nf-ringkasan" class="input" /></div>
+                <div class="field"><label>Isi Berita Lengkap</label><textarea id="nf-konten" class="textarea" rows="4" required></textarea></div>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px"><input type="checkbox" id="nf-pinned" /> Sematkan sebagai informasi prioritas</label>
+                <div style="display:flex;gap:8px">
+                  <button type="submit" class="btn btn-primary">Simpan Berita</button>
+                  <button type="button" class="btn btn-outline" id="nf-reset">Batal / Baru</button>
+                </div>
+              </form>
+            </div>
+            <div class="card">
+              <h3 style="margin:0 0 12px;color:var(--primary-800)">Daftar Berita Tersimpan</h3>
+              <div id="admin-news-list" style="display:grid;gap:10px;max-height:580px;overflow-y:auto"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: POINTS / FASILITAS -->
+        <section class="admin-pane" id="pane-points" style="display:none">
+          <div class="service-split">
+            <div class="card">
+              <h3 style="margin:0 0 10px;color:var(--primary-800)" id="pt-form-title">Tambah Titik Lokasi GIS</h3>
+              <p style="font-size:12px;color:var(--text-muted);margin:0 0 10px">Klik di peta kecil di bawah untuk mengambil koordinat (otomatis mendeteksi batas desa yang sah di Kecamatan Bawang).</p>
+              <div id="admin-picker-map" style="height:240px;border-radius:10px;border:1px solid var(--border);margin-bottom:12px"></div>
+              <form id="pt-form" class="form-grid">
+                <input type="hidden" id="pf-id" />
+                <div class="field"><label>Nama Lokasi</label><input type="text" id="pf-nama" class="input" required /></div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Kategori</label><select id="pf-kat" class="select"></select></div>
+                  <div class="field"><label>Jenis Spesifik</label><input type="text" id="pf-jenis" class="input" placeholder="Misal: Balai Desa, SD, Masjid" /></div>
+                </div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Latitude</label><input type="number" step="0.000001" id="pf-lat" class="input" required placeholder="-7.405000" /></div>
+                  <div class="field"><label>Longitude</label><input type="number" step="0.000001" id="pf-lon" class="input" required placeholder="109.627000" /></div>
+                </div>
+                <div class="field"><label>Alamat Lengkap</label><input type="text" id="pf-alamat" class="input" /></div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Sumber Data</label><input type="text" id="pf-sumber" class="input" value="Input Admin Kecamatan Bawang" /></div>
+                  <div class="field"><label>Status Verifikasi</label>
+                    <select id="pf-status" class="select">
+                      <option value="terverifikasi">terverifikasi</option>
+                      <option value="belum_terverifikasi">belum_terverifikasi</option>
+                    </select>
+                  </div>
+                </div>
+                <div style="display:flex;gap:8px">
+                  <button type="submit" class="btn btn-primary">Simpan Titik GIS</button>
+                  <button type="button" class="btn btn-outline" id="pf-reset">Reset</button>
+                </div>
+              </form>
+            </div>
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap">
+                <h3 style="margin:0;color:var(--primary-800)">Titik Lokasi Terdata (<span id="pt-total-badge">0</span>)</h3>
+                <input type="search" id="pt-admin-search" class="input" placeholder="Cari titik atau desa..." style="min-width:200px" />
+              </div>
+              <div class="table-wrap" style="max-height:580px;overflow-y:auto">
+                <table class="data-table">
+                  <thead><tr><th>Nama &amp; Desa</th><th>Kategori</th><th>Aksi</th></tr></thead>
+                  <tbody id="admin-pts-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: 18 DESA -->
+        <section class="admin-pane" id="pane-villages" style="display:none">
+          <div class="card">
+            <h3 style="margin:0 0 12px;color:var(--primary-800)">Perbarui Profil &amp; Informasi Desa</h3>
+            <div class="toolbar">
+              <select id="vil-select" class="select" style="min-width:260px"></select>
+              <a href="/desa/bawang" target="_blank" id="vil-preview-link" class="btn btn-outline btn-sm">Buka Halaman Desa</a>
+            </div>
+            <form id="vil-form" class="form-grid">
+              <div class="form-grid-2">
+                <div class="field"><label>Tagline Desa</label><input type="text" id="vf-tagline" class="input" /></div>
+                <div class="field"><label>Jumlah Penduduk (Jiwa)</label><input type="number" id="vf-pop" class="input" /></div>
+              </div>
+              <div class="form-grid-2" style="grid-template-columns:repeat(3,1fr)">
+                <div class="field"><label>Jumlah Dusun (opsional)</label><input type="number" id="vf-dusun-cnt" class="input" /></div>
+                <div class="field"><label>Jumlah RW (opsional)</label><input type="number" id="vf-rw-cnt" class="input" /></div>
+                <div class="field"><label>Jumlah RT (opsional)</label><input type="number" id="vf-rt-cnt" class="input" /></div>
+              </div>
+              <div class="field"><label>Alamat Kantor Desa</label><input type="text" id="vf-alamat" class="input" /></div>
+              <div class="field"><label>Keterangan Pembagian Dusun / RW / RT</label><input type="text" id="vf-dusun" class="input" /></div>
+              <div class="field"><label>Deskripsi Profil Desa</label><textarea id="vf-desc" class="textarea" rows="3"></textarea></div>
+              <div class="field"><label>Potensi Unggulan Desa</label><textarea id="vf-potensi" class="textarea" rows="2"></textarea></div>
+              <div><button type="submit" class="btn btn-primary">Simpan Perubahan Desa</button></div>
+            </form>
+          </div>
+        </section>
+
+        <!-- TAB 4: KATEGORI POINT -->
+        <section class="admin-pane" id="pane-categories" style="display:none">
+          <div class="service-split">
+            <div class="card">
+              <h3 style="margin:0 0 12px;color:var(--primary-800)">Tambah / Ubah Kategori Point</h3>
+              <form id="cat-form" class="form-grid">
+                <div class="field"><label>Kode Kategori (misal: pariwisata_desa)</label><input type="text" id="cf-key" class="input" required /></div>
+                <div class="field"><label>Label Tampilan</label><input type="text" id="cf-label" class="input" required /></div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Warna Penanda</label><input type="color" id="cf-color" class="input" value="#0F766E" style="height:42px;padding:4px" /></div>
+                  <div class="field"><label>Kelompok</label><input type="text" id="cf-group" class="input" value="Fasilitas Pelayanan" /></div>
+                </div>
+                <div style="display:flex;gap:8px">
+                  <button type="submit" class="btn btn-primary">Tambah Kategori Baru</button>
+                </div>
+              </form>
+            </div>
+            <div class="card">
+              <h3 style="margin:0 0 12px;color:var(--primary-800)">Kategori Terdaftar</h3>
+              <div id="admin-cats-list" style="display:grid;gap:8px"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 5: INFORMASI WILAYAH & PASSWORD -->
+        <section class="admin-pane" id="pane-region" style="display:none">
+          <div class="service-split">
+            <div class="card">
+              <h3 style="margin:0 0 12px;color:var(--primary-800)">Informasi Wilayah Kecamatan Bawang</h3>
+              <form id="reg-form" class="form-grid">
+                <div class="field"><label>Nama Kecamatan</label><input type="text" id="rf-nama" class="input" /></div>
+                <div class="field"><label>Alamat Kantor Kecamatan</label><input type="text" id="rf-alamat" class="input" /></div>
+                <div class="form-grid-2">
+                  <div class="field"><label>Jam Layanan</label><input type="text" id="rf-jam" class="input" /></div>
+                  <div class="field"><label>Telepon / Kontak</label><input type="text" id="rf-tel" class="input" /></div>
+                </div>
+                <div class="field"><label>Email Resmi</label><input type="email" id="rf-email" class="input" /></div>
+                <div class="field"><label>Deskripsi Hero Beranda</label><textarea id="rf-hero" class="textarea" rows="3"></textarea></div>
+                <div class="field"><label>Pita Pengumuman Aktif (Homepage)</label><textarea id="rf-ann" class="textarea" rows="2"></textarea></div>
+                <div><button type="submit" class="btn btn-primary">Simpan Informasi Wilayah</button></div>
+              </form>
+            </div>
+            <div class="card" style="align-content:start">
+              <h3 style="margin:0 0 12px;color:var(--primary-800)">Keamanan Akun Pengelola</h3>
+              <form id="pass-form" class="form-grid">
+                <div class="field"><label>Kata Sandi Baru (min. 6 karakter)</label><input type="password" id="new-pass" class="input" minlength="6" required /></div>
+                <button type="submit" class="btn btn-outline">Perbarui Kata Sandi Admin</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

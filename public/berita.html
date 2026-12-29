@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berita &amp; Pengumuman • Portal Kecamatan Bawang</title>
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Beranda</a> &rsaquo; <span>Berita &amp; Pengumuman</span></div>
+      <h1>Berita &amp; Pengumuman Kecamatan Bawang</h1>
+      <p style="margin:6px 0 0;color:rgba(255,255,255,0.85)">Informasi pembangunan wilayah, pengumuman administrasi, dan kabar resmi desa-desa Kecamatan Bawang.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="toolbar">
+        <input type="search" id="news-search" class="input" placeholder="Cari berita atau pengumuman..." style="flex:1;min-width:220px" />
+        <select id="news-desa" class="select"><option value="all">Semua Wilayah</option></select>
+      </div>
+      <div class="cards-grid-3" id="all-news-grid"></div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="news-modal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px">
+        <span class="badge badge-emerald" id="modal-news-cat">Berita</span>
+        <button class="btn btn-outline btn-sm" id="modal-close-btn">Tutup</button>
+      </div>
+      <h2 id="modal-news-title" style="margin:0 0 8px;color:var(--primary-800);font-size:22px"></h2>
+      <div id="modal-news-meta" style="font-size:12.5px;color:var(--text-light);margin-bottom:16px"></div>
+      <div id="modal-news-body" style="font-size:14.5px;line-height:1.75;white-space:pre-line"></div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+  <script type="module" src="/js/berita.js"></script>
+</body>
+</html>

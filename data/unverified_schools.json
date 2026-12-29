@@ -1,0 +1,444 @@
+{
+  "Wanadri": [
+    {
+      "npsn": "69852345",
+      "nama": "KB AL FARROS",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "WANADRI",
+      "desa": "Wanadri",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.473316, 109.633063) berada di luar poligon Desa Wanadri (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69852346",
+      "nama": "KB. AL-ASKAR",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "SILANGIT",
+      "desa": "Wanadri",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4458251, 109.6243653) berada di luar poligon Desa Wanadri (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351971",
+      "nama": "TK PERTIWI WANADRI",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "DESA WANADRI",
+      "desa": "Wanadri",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4491916, 109.6340535) berada di luar poligon Desa Wanadri (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "60710713",
+      "nama": "MIS AL HUDA WANADRI",
+      "jenjang": "MI",
+      "status": "SWASTA",
+      "alamat": "JL. KARANG PUCUNG DESA WANADRI",
+      "desa": "Wanadri",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4598, 109.6111) berada di luar poligon Desa Wanadri (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20304071",
+      "nama": "SD Negeri 4 Wanadri",
+      "jenjang": "SD",
+      "status": "NEGERI",
+      "alamat": "Dusun Kalilandak",
+      "desa": "Wanadri",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4859, 109.619) berada di luar poligon Desa Wanadri (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "K5669941",
+      "nama": "LKP Penyangga So Seishun",
+      "jenjang": "Kursus",
+      "status": "SWASTA",
+      "alamat": "Desa Pucang RT.004, RW.001, Kecamatan Bawang, Kabupaten Banjarnegara, Jawa Tenga",
+      "desa": "Wanadri",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat belum tersedia di Kemendikdasmen"
+    }
+  ],
+  "Kebondalem": [
+    {
+      "npsn": "69852347",
+      "nama": "DARUL ULUM",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "MAWAR RT.02,RW.4",
+      "desa": "Kebondalem",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4941759, 109.6136545) berada di luar poligon Desa Kebondalem (terdeteksi di Wanadri) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69852350",
+      "nama": "KB NANDA RAHAYU",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "PETIR",
+      "desa": "Kebondalem",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4365159, 109.6340444) berada di luar poligon Desa Kebondalem (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "60710714",
+      "nama": "MIS MAARIF KEBONDALEM",
+      "jenjang": "MI",
+      "status": "SWASTA",
+      "alamat": "JL.KALIPELUSAN RT 1 RW 6",
+      "desa": "Kebondalem",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4661, 109.629) berada di luar poligon Desa Kebondalem (terdeteksi di Wiramastra) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Majalengka": [
+    {
+      "npsn": "69852349",
+      "nama": "KB AL-IRSYAD",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "MAJALANGU RT 3 RW 7",
+      "desa": "Majalengka",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.3833856, 109.6532397) berada di luar poligon Desa Majalengka (terdeteksi di Pucang) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69883039",
+      "nama": "KB. AL-HUDA",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "KARANGGANDUL RT 01 RW 04",
+      "desa": "Majalengka",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4066792, 109.6648504) berada di luar poligon Desa Majalengka (terdeteksi di Pucang) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351973",
+      "nama": "TK PERTIWI 2 MAJALENGKA",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "MAJALENGKA",
+      "desa": "Majalengka",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4232943, 109.6233503) berada di luar poligon Desa Majalengka (terdeteksi di Depok) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351970",
+      "nama": "TK PERTIWI MAJALENGKA",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "JL. RAYA MAJALENGKA",
+      "desa": "Majalengka",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4051679, 109.6112887) berada di luar poligon Desa Majalengka (terdeteksi di Binorong) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "60710712",
+      "nama": "MI COKROAMINOTO 02 MAJALENGKA",
+      "jenjang": "MI",
+      "status": "SWASTA",
+      "alamat": "Jalan Wiradrana RT 01 RW 10",
+      "desa": "Majalengka",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.393062, 109.63565) berada di luar poligon Desa Majalengka (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Kutayasa": [
+    {
+      "npsn": "69906384",
+      "nama": "Pos PAUD Tunas Bangsa",
+      "jenjang": "SPS",
+      "status": "SWASTA",
+      "alamat": "Kutayasa",
+      "desa": "Kutayasa",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.38785, 109.6357446) berada di luar poligon Desa Kutayasa (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351972",
+      "nama": "TK PGRI KUTAYASA",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "DESA KUTAYASA",
+      "desa": "Kutayasa",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4924, 109.608) berada di luar poligon Desa Kutayasa (terdeteksi di Wanadri) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Winong": [
+    {
+      "npsn": "69852522",
+      "nama": "POS PAUD AL KHUSNA",
+      "jenjang": "SPS",
+      "status": "SWASTA",
+      "alamat": "WINONG RT.01 RW.04",
+      "desa": "Winong",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.410156, 109.631997) berada di luar poligon Desa Winong (terdeteksi di Mantrianom) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351968",
+      "nama": "TK PERTIWI WINONG",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "JL. RAYA WINONG",
+      "desa": "Winong",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4244399, 109.6275585) berada di luar poligon Desa Winong (terdeteksi di Depok) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351969",
+      "nama": "TK PGRI WINONG",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "KALIURANG",
+      "desa": "Winong",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4164764, 109.6114883) berada di luar poligon Desa Winong (terdeteksi di Binorong) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351046",
+      "nama": "SMP NEGERI 4 SATU ATAP BAWANG",
+      "jenjang": "SMP",
+      "status": "NEGERI",
+      "alamat": "Kec. Bawang",
+      "desa": "Winong",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4076, 109.6214) berada di luar poligon Desa Winong (terdeteksi di Mantrianom) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Depok": [
+    {
+      "npsn": "69852354",
+      "nama": "KB RIYADHUS ZAHRA",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "DEPOK RT 04 RW 01",
+      "desa": "Depok",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4345801, 109.6382451) berada di luar poligon Desa Depok (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Watuurip": [
+    {
+      "npsn": "70057980",
+      "nama": "TK TAKHFIDZ AZ-ZAHRA WATUURIP",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "Desa Watuurip RT.003 RW.003",
+      "desa": "Watuurip",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat belum tersedia di Kemendikdasmen"
+    }
+  ],
+  "Masaran": [
+    {
+      "npsn": "20351966",
+      "nama": "TK PERTIWI MASARAN",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "JL. RAYA KEBONDALEM KM 3",
+      "desa": "Masaran",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4023197, 109.5961402) berada di luar poligon Desa Masaran (terdeteksi di Joho) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Serang": [
+    {
+      "npsn": "20351967",
+      "nama": "TK PERTIWI SERANG",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "DESA SERANG",
+      "desa": "Serang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.3912764, 109.6458288) berada di luar poligon Desa Serang (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Mantrianom": [
+    {
+      "npsn": "69852357",
+      "nama": "KB KI HADJAR DEWANTARA",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "BANAGARA",
+      "desa": "Mantrianom",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.3845241, 109.622014) berada di luar poligon Desa Mantrianom (terdeteksi di luar kecamatan) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351964",
+      "nama": "TK PERTIWI MANTRIANOM",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "BANJARSARI",
+      "desa": "Mantrianom",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4161476, 109.6061595) berada di luar poligon Desa Mantrianom (terdeteksi di Binorong) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Joho": [
+    {
+      "npsn": "69911540",
+      "nama": "POS PAUD BUNDA",
+      "jenjang": "SPS",
+      "status": "SWASTA",
+      "alamat": "JOHO",
+      "desa": "Joho",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4753372, 109.6346029) berada di luar poligon Desa Joho (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Bawang": [
+    {
+      "npsn": "69907564",
+      "nama": "KB AISYIYAH",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "Bawang",
+      "desa": "Bawang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4507376, 109.6296328) berada di luar poligon Desa Bawang (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69883053",
+      "nama": "KB SASANDRA",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "BAWANG",
+      "desa": "Bawang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.3833223, 109.6390395) berada di luar poligon Desa Bawang (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20351963",
+      "nama": "TK PERTIWI BAWANG",
+      "jenjang": "TK",
+      "status": "SWASTA",
+      "alamat": "JL. RAYA BAWANG",
+      "desa": "Bawang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4287154, 109.6381378) berada di luar poligon Desa Bawang (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "60710706",
+      "nama": "MIS MUHAMMADIYAH BAWANG",
+      "jenjang": "MI",
+      "status": "SWASTA",
+      "alamat": "JL.H.BUSRO",
+      "desa": "Bawang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.3952, 109.6321) berada di luar poligon Desa Bawang (terdeteksi di Bandingan) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "20304602",
+      "nama": "SD Negeri 1 Bawang",
+      "jenjang": "SD",
+      "status": "NEGERI",
+      "alamat": "Jl. Raya Bawang no.20",
+      "desa": "Bawang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4008, 109.6177) berada di luar poligon Desa Bawang (terdeteksi di Mantrianom) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Bandingan": [
+    {
+      "npsn": "69852360",
+      "nama": "KB AR ROHMAH",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "BANDINGAN",
+      "desa": "Bandingan",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4088894, 109.6464173) berada di luar poligon Desa Bandingan (terdeteksi di Gemuruh) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Blambangan": [
+    {
+      "npsn": "69852361",
+      "nama": "KB AISYIYAH II",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "PRAMUKA",
+      "desa": "Blambangan",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4893399, 109.6209902) berada di luar poligon Desa Blambangan (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69852258",
+      "nama": "KB BE EXCELLENT",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "KOMPLEK PERUM KARANGSEMI RT 05 RW 05 BLAMBANGAN",
+      "desa": "Blambangan",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4436114, 109.6322435) berada di luar poligon Desa Blambangan (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Gemuruh": [
+    {
+      "npsn": "69883046",
+      "nama": "KB BUNGA MENTARI",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "Jl Gemuruh",
+      "desa": "Gemuruh",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4525467, 109.6219244) berada di luar poligon Desa Gemuruh (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69852362",
+      "nama": "KB MENTARI PAGI",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "GEMURUH RT 04,RW 10",
+      "desa": "Gemuruh",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4435919, 109.6379741) berada di luar poligon Desa Gemuruh (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+    }
+  ],
+  "Pucang": [
+    {
+      "npsn": "69883056",
+      "nama": "KB. BINA NUSANTARA",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "JL. Raya Pucang Km 03 No. 46 RT 02 RW 01",
+      "desa": "Pucang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4338641, 109.6114757) berada di luar poligon Desa Pucang (terdeteksi di Kutayasa) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "69883051",
+      "nama": "KB.INTAN PERSADA",
+      "jenjang": "KB",
+      "status": "SWASTA",
+      "alamat": "KEMUSUK",
+      "desa": "Pucang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.4618653, 109.6207975) berada di luar poligon Desa Pucang (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+    },
+    {
+      "npsn": "K5650630",
+      "nama": "LKP Thufel",
+      "jenjang": "Kursus",
+      "status": "SWASTA",
+      "alamat": "Jl. Raya Pucang No 04 Rt 01/01 Desa Pucang Kec Bawang, Kab Banjarnegara, Jawa Te",
+      "desa": "Pucang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat belum tersedia di Kemendikdasmen"
+    },
+    {
+      "npsn": "P2965190",
+      "nama": "PKBM BINA NUSANTARA",
+      "jenjang": "PKBM",
+      "status": "SWASTA",
+      "alamat": "DESA PUCANG RT.01 RW.01",
+      "desa": "Pucang",
+      "status_koordinat": "belum_terverifikasi",
+      "catatan": "Koordinat Kemendikdasmen (-7.3908, 109.6277) berada di luar poligon Desa Pucang (terdeteksi di Bandingan) sehingga tidak ditampilkan di peta."
+    }
+  ]
+}

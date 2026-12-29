@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Direktori Lokasi &amp; Fasilitas 18 Desa • Portal Kecamatan Bawang</title>
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Beranda</a> &rsaquo; <span>Direktori Lokasi &amp; Fasilitas</span></div>
+      <h1>Direktori Lokasi &amp; Potensi Wilayah</h1>
+      <p style="margin:6px 0 0;color:rgba(255,255,255,0.85);max-width:720px">
+        Daftar terverifikasi fasilitas pendidikan, kesehatan, pemerintahan, tempat ibadah, pusat ekonomi, kuliner, jasa, dan wisata di seluruh 18 desa Kecamatan Bawang.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="card" style="margin-bottom:20px">
+        <div class="toolbar" style="margin-bottom:0">
+          <input type="search" id="dir-search" class="input" placeholder="Cari nama sekolah, fasilitas, alamat..." style="flex:1;min-width:220px" />
+          <select id="dir-desa" class="select"><option value="all">Semua 18 Desa</option></select>
+          <select id="dir-cat" class="select"><option value="all">Semua Kategori</option></select>
+          <a href="/peta?level=5" class="btn btn-primary btn-sm" id="dir-open-map">Lihat Semua di Peta GIS</a>
+        </div>
+      </div>
+
+      <div style="margin-bottom:12px;font-size:13.5px;color:var(--text-muted)" id="dir-count">Memuat direktori...</div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nama Lokasi</th>
+              <th>Desa</th>
+              <th>Kategori &amp; Jenis</th>
+              <th>Alamat</th>
+              <th>Sumber &amp; Koordinat</th>
+            </tr>
+          </thead>
+          <tbody id="dir-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script type="module" src="/js/direktori.js"></script>
+</body>
+</html>

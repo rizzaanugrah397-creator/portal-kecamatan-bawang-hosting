@@ -1,0 +1,415 @@
+{
+  "Bandingan": {
+    "kode_kd": "33.04.05.2015",
+    "slug": "bandingan",
+    "populasi": 1713,
+    "luas_ha": 132.7,
+    "bangunan": 536,
+    "point_terverifikasi": 14,
+    "point_per_kategori": {
+      "pendidikan": 7,
+      "kesehatan": 1,
+      "pemerintahan": 2,
+      "ekonomi": 2,
+      "fasilitas_umum": 2
+    },
+    "sekolah_belum_terverifikasi_koordinat": 1,
+    "jalan_km": {
+      "provinsi": 0.01,
+      "kabupaten": 0.52,
+      "desa": 1.18,
+      "lingkungan": 6.27,
+      "total": 7.98
+    }
+  },
+  "Bawang": {
+    "kode_kd": "33.04.05.2014",
+    "slug": "bawang",
+    "populasi": 4341,
+    "luas_ha": 322.72,
+    "bangunan": 1479,
+    "point_terverifikasi": 17,
+    "point_per_kategori": {
+      "pendidikan": 4,
+      "kesehatan": 1,
+      "pemerintahan": 2,
+      "ekonomi": 1,
+      "kuliner": 2,
+      "jasa": 1,
+      "fasilitas_umum": 5,
+      "perusahaan": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 5,
+    "jalan_km": {
+      "provinsi": 1.16,
+      "kabupaten": 2.67,
+      "desa": 0,
+      "lingkungan": 19.23,
+      "total": 23.07
+    }
+  },
+  "Binorong": {
+    "kode_kd": "33.04.05.2012",
+    "slug": "binorong",
+    "populasi": 5343,
+    "luas_ha": 197.77,
+    "bangunan": 1792,
+    "point_terverifikasi": 25,
+    "point_per_kategori": {
+      "pendidikan": 8,
+      "kesehatan": 1,
+      "pemerintahan": 1,
+      "ekonomi": 5,
+      "kuliner": 3,
+      "jasa": 3,
+      "fasilitas_umum": 2,
+      "perusahaan": 2
+    },
+    "sekolah_belum_terverifikasi_koordinat": 0,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 0.51,
+      "desa": 3.36,
+      "lingkungan": 17.77,
+      "total": 21.63
+    }
+  },
+  "Blambangan": {
+    "kode_kd": "33.04.05.2016",
+    "slug": "blambangan",
+    "populasi": 6252,
+    "luas_ha": 343.79,
+    "bangunan": 1853,
+    "point_terverifikasi": 36,
+    "point_per_kategori": {
+      "pendidikan": 12,
+      "kesehatan": 1,
+      "ibadah": 1,
+      "ekonomi": 3,
+      "kuliner": 5,
+      "jasa": 3,
+      "fasilitas_umum": 9,
+      "perusahaan": 2
+    },
+    "sekolah_belum_terverifikasi_koordinat": 2,
+    "jalan_km": {
+      "provinsi": 3.02,
+      "kabupaten": 2.6,
+      "desa": 3.4,
+      "lingkungan": 14.34,
+      "total": 23.36
+    }
+  },
+  "Depok": {
+    "kode_kd": "33.04.05.2007",
+    "slug": "depok",
+    "populasi": 1053,
+    "luas_ha": 165.99,
+    "bangunan": 381,
+    "point_terverifikasi": 3,
+    "point_per_kategori": {
+      "pendidikan": 2,
+      "kuliner": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 1,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 1.63,
+      "desa": 1.35,
+      "lingkungan": 4.32,
+      "total": 7.3
+    }
+  },
+  "Gemuruh": {
+    "kode_kd": "33.04.05.2017",
+    "slug": "gemuruh",
+    "populasi": 6389,
+    "luas_ha": 304.7,
+    "bangunan": 1658,
+    "point_terverifikasi": 126,
+    "point_per_kategori": {
+      "pendidikan": 14,
+      "kesehatan": 6,
+      "pemerintahan": 3,
+      "ibadah": 14,
+      "ekonomi": 27,
+      "kuliner": 17,
+      "jasa": 32,
+      "fasilitas_umum": 8,
+      "perusahaan": 3,
+      "pribadi": 2
+    },
+    "sekolah_belum_terverifikasi_koordinat": 2,
+    "jalan_km": {
+      "provinsi": 0.69,
+      "kabupaten": 0,
+      "desa": 5.67,
+      "lingkungan": 25.02,
+      "total": 31.37
+    }
+  },
+  "Joho": {
+    "kode_kd": "33.04.05.2013",
+    "slug": "joho",
+    "populasi": 2567,
+    "luas_ha": 174.16,
+    "bangunan": 728,
+    "point_terverifikasi": 5,
+    "point_per_kategori": {
+      "pendidikan": 2,
+      "kesehatan": 1,
+      "ibadah": 1,
+      "ekonomi": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 1,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 0,
+      "desa": 0,
+      "lingkungan": 10.17,
+      "total": 10.17
+    }
+  },
+  "Kebondalem": {
+    "kode_kd": "33.04.05.2002",
+    "slug": "kebondalem",
+    "populasi": 4374,
+    "luas_ha": 495.54,
+    "bangunan": 815,
+    "point_terverifikasi": 5,
+    "point_per_kategori": {
+      "pendidikan": 5
+    },
+    "sekolah_belum_terverifikasi_koordinat": 3,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 0.57,
+      "desa": 9.29,
+      "lingkungan": 9.66,
+      "total": 19.52
+    }
+  },
+  "Kutayasa": {
+    "kode_kd": "33.04.05.2005",
+    "slug": "kutayasa",
+    "populasi": 1926,
+    "luas_ha": 379.16,
+    "bangunan": 1010,
+    "point_terverifikasi": 6,
+    "point_per_kategori": {
+      "pendidikan": 2,
+      "ekonomi": 3,
+      "kuliner": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 2,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 3.21,
+      "desa": 2.44,
+      "lingkungan": 14.13,
+      "total": 19.77
+    }
+  },
+  "Majalengka": {
+    "kode_kd": "33.04.05.2003",
+    "slug": "majalengka",
+    "populasi": 3776,
+    "luas_ha": 629.3,
+    "bangunan": 1298,
+    "point_terverifikasi": 14,
+    "point_per_kategori": {
+      "pendidikan": 7,
+      "pemerintahan": 1,
+      "ibadah": 1,
+      "ekonomi": 1,
+      "jasa": 1,
+      "fasilitas_umum": 2,
+      "perusahaan": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 5,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 8.21,
+      "desa": 1.24,
+      "lingkungan": 13.31,
+      "total": 22.76
+    }
+  },
+  "Mantrianom": {
+    "kode_kd": "33.04.05.2011",
+    "slug": "mantrianom",
+    "populasi": 5487,
+    "luas_ha": 323.18,
+    "bangunan": 1779,
+    "point_terverifikasi": 33,
+    "point_per_kategori": {
+      "pendidikan": 16,
+      "pemerintahan": 2,
+      "ibadah": 1,
+      "ekonomi": 7,
+      "kuliner": 1,
+      "jasa": 4,
+      "fasilitas_umum": 1,
+      "perusahaan": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 2,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 2.47,
+      "desa": 2.41,
+      "lingkungan": 14.04,
+      "total": 18.91
+    }
+  },
+  "Masaran": {
+    "kode_kd": "33.04.05.2009",
+    "slug": "masaran",
+    "populasi": 3151,
+    "luas_ha": 380.14,
+    "bangunan": 1290,
+    "point_terverifikasi": 8,
+    "point_per_kategori": {
+      "pendidikan": 3,
+      "ekonomi": 3,
+      "jasa": 1,
+      "perusahaan": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 1,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 4.5,
+      "desa": 3.67,
+      "lingkungan": 9.89,
+      "total": 18.07
+    }
+  },
+  "Pucang": {
+    "kode_kd": "33.04.05.2018",
+    "slug": "pucang",
+    "populasi": 6838,
+    "luas_ha": 375.52,
+    "bangunan": 2432,
+    "point_terverifikasi": 57,
+    "point_per_kategori": {
+      "pendidikan": 19,
+      "pemerintahan": 2,
+      "ibadah": 4,
+      "ekonomi": 8,
+      "kuliner": 7,
+      "jasa": 8,
+      "fasilitas_umum": 8,
+      "perusahaan": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 4,
+    "jalan_km": {
+      "provinsi": 0.83,
+      "kabupaten": 4.3,
+      "desa": 4.19,
+      "lingkungan": 19.23,
+      "total": 28.55
+    }
+  },
+  "Serang": {
+    "kode_kd": "33.04.05.2010",
+    "slug": "serang",
+    "populasi": 1328,
+    "luas_ha": 142.69,
+    "bangunan": 358,
+    "point_terverifikasi": 3,
+    "point_per_kategori": {
+      "pendidikan": 2,
+      "perusahaan": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 1,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 0.5,
+      "desa": 1.98,
+      "lingkungan": 4.66,
+      "total": 7.14
+    }
+  },
+  "Wanadri": {
+    "kode_kd": "33.04.05.2001",
+    "slug": "wanadri",
+    "populasi": 4810,
+    "luas_ha": 629.2,
+    "bangunan": 1381,
+    "point_terverifikasi": 7,
+    "point_per_kategori": {
+      "pendidikan": 3,
+      "kesehatan": 1,
+      "ekonomi": 2,
+      "kuliner": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 6,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 6.8,
+      "desa": 5.63,
+      "lingkungan": 12,
+      "total": 24.43
+    }
+  },
+  "Watuurip": {
+    "kode_kd": "33.04.05.2008",
+    "slug": "watuurip",
+    "populasi": 1290,
+    "luas_ha": 343.51,
+    "bangunan": 571,
+    "point_terverifikasi": 4,
+    "point_per_kategori": {
+      "pendidikan": 3,
+      "fasilitas_umum": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 1,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 1.4,
+      "desa": 3.29,
+      "lingkungan": 5.32,
+      "total": 10.02
+    }
+  },
+  "Winong": {
+    "kode_kd": "33.04.05.2006",
+    "slug": "winong",
+    "populasi": 3068,
+    "luas_ha": 282.88,
+    "bangunan": 1053,
+    "point_terverifikasi": 8,
+    "point_per_kategori": {
+      "pendidikan": 6,
+      "pemerintahan": 1,
+      "jasa": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 4,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 2.94,
+      "desa": 4.89,
+      "lingkungan": 8.42,
+      "total": 16.25
+    }
+  },
+  "Wiramastra": {
+    "kode_kd": "33.04.05.2004",
+    "slug": "wiramastra",
+    "populasi": 3431,
+    "luas_ha": 377.37,
+    "bangunan": 1048,
+    "point_terverifikasi": 10,
+    "point_per_kategori": {
+      "pendidikan": 9,
+      "jasa": 1
+    },
+    "sekolah_belum_terverifikasi_koordinat": 0,
+    "jalan_km": {
+      "provinsi": 0,
+      "kabupaten": 2.54,
+      "desa": 0.64,
+      "lingkungan": 13.68,
+      "total": 16.86
+    }
+  }
+}

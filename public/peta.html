@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta GIS Interaktif 5 Level • Portal Kecamatan Bawang</title>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/vendor/markercluster/MarkerCluster.css" />
+  <link rel="stylesheet" href="/vendor/markercluster/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="/css/portal.css" />
+  <link rel="stylesheet" href="/css/map.css" />
+</head>
+<body class="map-page">
+  <div id="site-header-mount"></div>
+
+  <div class="gis-workspace" id="gis-workspace">
+    <!-- Left GIS Control Sidebar -->
+    <aside class="gis-sidebar" id="gis-sidebar">
+      <div class="gis-sidebar-tabs">
+        <button class="gis-tab-btn active" data-tab="filter">Cari &amp; Filter</button>
+        <button class="gis-tab-btn" data-tab="layers">Layer GIS</button>
+        <button class="gis-tab-btn" data-tab="list">Daftar Lokasi</button>
+      </div>
+
+      <div class="gis-sidebar-body">
+        <!-- Tab 1: Search & Filters -->
+        <div class="gis-tab-pane" id="tab-filter">
+          <div class="gis-panel-group">
+            <div class="gis-group-title"><span>Pencarian Desa &amp; Lokasi</span></div>
+            <input type="search" id="gis-search-input" class="input" style="width:100%" placeholder="Cari desa, sekolah, pasar, klinik..." />
+            <div class="search-results-box" id="gis-search-results"></div>
+          </div>
+
+          <div class="gis-panel-group">
+            <div class="gis-group-title"><span>Filter Wilayah Desa (18 Desa)</span></div>
+            <select id="gis-desa-filter" class="select" style="width:100%">
+              <option value="all">Semua 18 Desa (Kecamatan Bawang)</option>
+            </select>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px">
+              <button class="btn btn-outline btn-sm" id="btn-zoom-selected-desa">Zoom ke Desa</button>
+              <a href="/desa/bawang" class="btn btn-primary btn-sm" id="btn-open-desa-page" style="display:none">Profil Desa</a>
+            </div>
+          </div>
+
+          <div class="gis-panel-group">
+            <div class="gis-group-title">
+              <span>Kategori Fasilitas &amp; Point</span>
+              <button type="button" id="btn-toggle-all-cats" style="border:none;background:none;color:var(--emerald-600);font-weight:700;cursor:pointer;font-size:11.5px">Semua / Reset</button>
+            </div>
+            <div id="gis-cat-filters"></div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Layer Control & Basemap -->
+        <div class="gis-tab-pane" id="tab-layers" style="display:none">
+          <div class="gis-panel-group">
+            <div class="gis-group-title"><span>Mode Visibilitas Skala</span></div>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;font-weight:600">
+              <input type="checkbox" id="chk-auto-hierarchy" checked />
+              Hirarki Otomatis 5 Level (Sesuai Zoom)
+            </label>
+            <p style="font-size:11.5px;color:var(--text-muted);margin:6px 0 0">
+              Aktif: Kecamatan (z&le;12) &rarr; Desa (z13–14) &rarr; RW (z15) &rarr; RT (z16) &rarr; Bangunan &amp; Fasilitas (z&ge;17). Matikan untuk menampilkan layer terpilih di semua skala.
+            </p>
+          </div>
+
+          <div class="gis-panel-group">
+            <div class="gis-group-title"><span>Peta Dasar (Basemap)</span></div>
+            <div style="display:grid;gap:6px;font-size:13px">
+              <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="radio" name="basemap" value="osm" checked /> OpenStreetMap (Jalan &amp; Toponimi)</label>
+              <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="radio" name="basemap" value="esri" /> Citra Satelit (Esri World Imagery)</label>
+              <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="radio" name="basemap" value="none" /> Kanvas Bersih (Tanpa Basemap)</label>
+            </div>
+          </div>
+
+          <div class="gis-panel-group">
+            <div class="gis-group-title"><span>Batas Administrasi</span></div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="kecamatan" checked /><span class="layer-swatch" style="background:rgba(9,107,104,0.2);border:2px solid #064D4B"></span> Batas Kecamatan</label>
+              <button class="level-chip" data-jump-level="1">L1</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="desa" checked /><span class="layer-swatch" style="background:rgba(16,185,129,0.25);border:1px solid #064D4B"></span> Batas 18 Desa</label>
+              <button class="level-chip" data-jump-level="2">L2</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="rw" checked /><span class="layer-swatch" style="background:rgba(14,116,144,0.12);border:1.5px dashed #0e7490"></span> Batas RW (Gemuruh)</label>
+              <button class="level-chip" data-jump-level="3">L3</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="rt" checked /><span class="layer-swatch" style="background:rgba(217,119,6,0.1);border:1px dotted #d97706"></span> Batas RT (Gemuruh)</label>
+              <button class="level-chip" data-jump-level="4">L4</button>
+            </div>
+          </div>
+
+          <div class="gis-panel-group">
+            <div class="gis-group-title"><span>Jaringan Jalan, Sungai &amp; Lahan</span></div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="jalan_provinsi" checked /><span class="layer-line-swatch" style="background:#b91c1c"></span> Jalan Provinsi</label>
+              <button class="level-chip" data-jump-level="3">L3+</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="jalan_kabupaten" checked /><span class="layer-line-swatch" style="background:#d97706"></span> Jalan Kabupaten</label>
+              <button class="level-chip" data-jump-level="3">L3+</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="sungai" checked /><span class="layer-line-swatch" style="background:#0284c7"></span> Sungai &amp; Saluran</label>
+              <button class="level-chip" data-jump-level="3">L3+</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="jalan_desa" checked /><span class="layer-line-swatch" style="background:#0f766e"></span> Jalan Desa</label>
+              <button class="level-chip" data-jump-level="4">L4+</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="penggunaan_lahan" checked /><span class="layer-swatch" style="background:rgba(132,204,22,0.35);border-color:#4d7c0f"></span> Sawah &amp; Lahan</label>
+              <button class="level-chip" data-jump-level="4">L4+</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="jalan_lingkungan" checked /><span class="layer-line-swatch" style="background:#64748b"></span> Jalan Lingkungan</label>
+              <button class="level-chip" data-jump-level="5">L5</button>
+            </div>
+            <div class="layer-row">
+              <label><input type="checkbox" data-layer="bangunan" checked /><span class="layer-swatch" style="background:#cbd5e1;border-color:#475569"></span> Bangunan (21.462)</label>
+              <button class="level-chip" data-jump-level="5">L5</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Filtered Point Directory List -->
+        <div class="gis-tab-pane" id="tab-list" style="display:none">
+          <div style="font-size:12.5px;color:var(--text-muted);margin-bottom:10px" id="poi-list-summary">Memuat daftar titik...</div>
+          <div id="gis-poi-list"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Map Canvas & Floating Controls -->
+    <div class="gis-map-wrap">
+      <div class="map-top-hud">
+        <div class="hud-pill-bar">
+          <button class="map-hud-btn" id="btn-toggle-sidebar" title="Buka/Tutup Panel" style="box-shadow:none;border:none;padding:5px 8px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            Panel
+          </button>
+          <span style="width:1px;height:20px;background:var(--border)"></span>
+          <button class="level-step-btn active" data-level-btn="1">L1 Kecamatan</button>
+          <button class="level-step-btn" data-level-btn="2">L2 Desa</button>
+          <button class="level-step-btn" data-level-btn="3">L3 RW</button>
+          <button class="level-step-btn" data-level-btn="4">L4 RT</button>
+          <button class="level-step-btn" data-level-btn="5">L5 Detail</button>
+        </div>
+
+        <div class="map-actions-hud">
+          <button class="map-hud-btn primary" id="btn-reset-kecamatan" title="Kembali ke tampilan awal Kecamatan Bawang">
+            Kembali ke Kec. Bawang
+          </button>
+          <button class="map-hud-btn" id="btn-legend">Legenda</button>
+          <button class="map-hud-btn" id="btn-fullscreen">Fullscreen</button>
+        </div>
+      </div>
+
+      <div id="gis-map"></div>
+
+      <div class="map-bottom-hud" id="map-status-hud">
+        Memuat peta GIS Kecamatan Bawang...
+      </div>
+
+      <div class="map-legend-float" id="map-legend-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <strong style="color:var(--primary-800);font-size:13px">Legenda Peta GIS</strong>
+          <button id="btn-close-legend" style="border:none;background:none;cursor:pointer;font-weight:700">&times;</button>
+        </div>
+        <div id="legend-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/vendor/markercluster/leaflet.markercluster.js"></script>
+  <script type="module" src="/js/map.js"></script>
+</body>
+</html>

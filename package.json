@@ -1,0 +1,16 @@
+{
+  "name": "portal-gis-kecamatan-bawang",
+  "version": "1.0.0",
+  "description": "Portal Informasi Wilayah & Web GIS Interaktif 5 Tingkat Kecamatan Bawang, Kabupaten Banjarnegara, Jawa Tengah",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "gis:build": "node scripts/build_gis_dataset.mjs",
+    "seed": "node scripts/build_seed_data.mjs",
+    "verify": "node scripts/verify_portal.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

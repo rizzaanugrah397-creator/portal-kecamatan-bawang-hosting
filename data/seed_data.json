@@ -1,0 +1,1343 @@
+{
+  "regionInfo": {
+    "nama_kecamatan": "Kecamatan Bawang",
+    "kabupaten": "Kabupaten Banjarnegara",
+    "provinsi": "Jawa Tengah",
+    "kode_kemendagri": "33.04.05",
+    "kode_pos": "53471",
+    "alamat_kantor": "Jl. Raya Mantrianom No. 33, Kec. Bawang, Kab. Banjarnegara, Jawa Tengah 53471",
+    "jam_layanan": "Senin–Kamis 07.30–15.30 WIB • Jumat 07.30–11.30 WIB",
+    "telepon": "(0286) 597xxx (Silakan verifikasi nomor resmi kantor)",
+    "email": "kontak@bawang-banjarnegara.desa.id",
+    "deskripsi_hero": "Portal informasi wilayah resmi & sistem informasi geografis terpadu 18 desa Kecamatan Bawang, Kabupaten Banjarnegara — menyajikan data kependudukan, potensi desa, fasilitas pelayanan publik, dan peta interaktif bertingkat 5 level berbasis data spasial nyata.",
+    "pengumuman_aktif": "Pemetaan GIS bertingkat Kecamatan Bawang kini menampilkan jaringan jalan, batas administrasi, dan sebaran fasilitas nyata di seluruh 18 desa. Klik \"Buka Peta GIS\" untuk menelusuri dari level Kecamatan hingga detail bangunan.",
+    "sumber_data": "Ekspor QGIS2Web Kecamatan Bawang, OpenStreetMap, Overture Maps (2026-12-16), Kemendikdasmen (030405), Wikidata, serta Portal Resmi Desa (desabawang.id & mantrianom-banjarnegara.desa.id)."
+  },
+  "categories": [
+    {
+      "key": "pemerintahan",
+      "label": "Pemerintahan",
+      "color": "#064D4B",
+      "icon": "landmark",
+      "group_name": "Fasilitas Pelayanan"
+    },
+    {
+      "key": "pendidikan",
+      "label": "Pendidikan",
+      "color": "#2563EB",
+      "icon": "school",
+      "group_name": "Pendidikan & Ibadah"
+    },
+    {
+      "key": "kesehatan",
+      "label": "Kesehatan",
+      "color": "#DC2626",
+      "icon": "medical",
+      "group_name": "Fasilitas Pelayanan"
+    },
+    {
+      "key": "ibadah",
+      "label": "Tempat Ibadah",
+      "color": "#059669",
+      "icon": "mosque",
+      "group_name": "Pendidikan & Ibadah"
+    },
+    {
+      "key": "ekonomi",
+      "label": "Ekonomi & Pasar",
+      "color": "#D97706",
+      "icon": "store",
+      "group_name": "Ekonomi & Usaha"
+    },
+    {
+      "key": "kuliner",
+      "label": "Kuliner",
+      "color": "#EA580C",
+      "icon": "utensils",
+      "group_name": "Ekonomi & Usaha"
+    },
+    {
+      "key": "jasa",
+      "label": "Usaha & Jasa",
+      "color": "#7C3AED",
+      "icon": "wrench",
+      "group_name": "Ekonomi & Usaha"
+    },
+    {
+      "key": "fasilitas_umum",
+      "label": "Fasilitas Umum & Wisata",
+      "color": "#0D9488",
+      "icon": "compass",
+      "group_name": "Fasilitas Pelayanan"
+    },
+    {
+      "key": "perusahaan",
+      "label": "Perusahaan / Industri",
+      "color": "#475569",
+      "icon": "factory",
+      "group_name": "Ekonomi & Usaha"
+    },
+    {
+      "key": "pribadi",
+      "label": "Objek Survei Pribadi",
+      "color": "#64748B",
+      "icon": "home",
+      "group_name": "Lainnya"
+    }
+  ],
+  "villages": [
+    {
+      "nama": "Bandingan",
+      "slug": "bandingan",
+      "kode_kd": "33.04.05.2015",
+      "populasi": 1713,
+      "luas_ha": 132.7,
+      "centroid_lon": 109.630679,
+      "centroid_lat": -7.393244,
+      "bbox": [
+        109.622841,
+        -7.399535,
+        109.634142,
+        -7.384069
+      ],
+      "bangunan_count": 536,
+      "points_count": 14,
+      "road_km_total": 7.98,
+      "road_km_json": {
+        "provinsi": 0.01,
+        "kabupaten": 0.52,
+        "desa": 1.18,
+        "lingkungan": 6.27,
+        "total": 7.98
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852360",
+          "nama": "KB AR ROHMAH",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "BANDINGAN",
+          "desa": "Bandingan",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4088894, 109.6464173) berada di luar poligon Desa Bandingan (terdeteksi di Gemuruh) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Kawasan Pendidikan Vokasi & Pelayanan Kesehatan Utara Bawang",
+      "deskripsi": "Desa Bandingan terletak di bagian utara Kecamatan Bawang dengan akses langsung jalur provinsi serta keberadaan fasilitas vital seperti SMK Negeri 2 Bawang, MTs Muhammadiyah Bawang, Puskesmas Bawang 1, Polsek Bawang, dan Kantor Pos Bawang.",
+      "potensi": "Jasa perdagangan koridor utara, pendidikan kejuruan dan madrasah, perikanan & pertanian aliran Sungai Serayu, serta UMKM pangan lokal.",
+      "alamat_kantor": "Desa Bandingan, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data pembagian rinci Dusun/RW/RT belum tersedia pada repositori GIS maupun sumber terbuka terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, OpenStreetMap, Kemendikdasmen, Wikipedia"
+    },
+    {
+      "nama": "Bawang",
+      "slug": "bawang",
+      "kode_kd": "33.04.05.2014",
+      "populasi": 4341,
+      "luas_ha": 322.72,
+      "centroid_lon": 109.615989,
+      "centroid_lat": -7.398952,
+      "bbox": [
+        109.604272,
+        -7.405877,
+        109.626533,
+        -7.387215
+      ],
+      "bangunan_count": 1479,
+      "points_count": 17,
+      "road_km_total": 23.07,
+      "road_km_json": {
+        "provinsi": 1.16,
+        "kabupaten": 2.67,
+        "desa": 0,
+        "lingkungan": 19.23,
+        "total": 23.07
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69907564",
+          "nama": "KB AISYIYAH",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "Bawang",
+          "desa": "Bawang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4507376, 109.6296328) berada di luar poligon Desa Bawang (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69883053",
+          "nama": "KB SASANDRA",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "BAWANG",
+          "desa": "Bawang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.3833223, 109.6390395) berada di luar poligon Desa Bawang (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351963",
+          "nama": "TK PERTIWI BAWANG",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "JL. RAYA BAWANG",
+          "desa": "Bawang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4287154, 109.6381378) berada di luar poligon Desa Bawang (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "60710706",
+          "nama": "MIS MUHAMMADIYAH BAWANG",
+          "jenjang": "MI",
+          "status": "SWASTA",
+          "alamat": "JL.H.BUSRO",
+          "desa": "Bawang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.3952, 109.6321) berada di luar poligon Desa Bawang (terdeteksi di Bandingan) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20304602",
+          "nama": "SD Negeri 1 Bawang",
+          "jenjang": "SD",
+          "status": "NEGERI",
+          "alamat": "Jl. Raya Bawang no.20",
+          "desa": "Bawang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4008, 109.6177) berada di luar poligon Desa Bawang (terdeteksi di Mantrianom) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Pusat Jasa Kesehatan Regional, Layanan Publik & Agro-Ekonomi",
+      "deskripsi": "Desa Bawang merupakan salah satu pusat aktivitas pelayanan kesehatan dan pemerintahan di Kecamatan Bawang, dengan keberadaan Rumah Sakit Islam (RSI) Banjarnegara, Balai Desa Bawang, Kantor Kecamatan Bawang, serta kawasan permukiman di Dusun Tegal Rejo, Danakerta, dan Mrica.",
+      "potensi": "Layanan kesehatan rujukan (RSI Banjarnegara), perdagangan jalur nasional Banjarnegara–Purwokerto, serta kawasan sekitar Bendungan Panglima Besar Soedirman (Waduk Mrica) di bagian utara.",
+      "alamat_kantor": "Desa Bawang, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "3 Dusun (Tegal Rejo, Danakerta, Mrica), 13 RW, dan 20 RT (sumber portal resmi desabawang.id; poligon GIS RW/RT belum tersedia).",
+      "jumlah_dusun": 3,
+      "jumlah_rw": 13,
+      "jumlah_rt": 20,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Portal Resmi desabawang.id, Overture Places, Kemendikdasmen"
+    },
+    {
+      "nama": "Binorong",
+      "slug": "binorong",
+      "kode_kd": "33.04.05.2012",
+      "populasi": 5343,
+      "luas_ha": 197.77,
+      "centroid_lon": 109.610332,
+      "centroid_lat": -7.409349,
+      "bbox": [
+        109.602601,
+        -7.420858,
+        109.616623,
+        -7.401308
+      ],
+      "bangunan_count": 1792,
+      "points_count": 25,
+      "road_km_total": 21.63,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 0.51,
+        "desa": 3.36,
+        "lingkungan": 17.77,
+        "total": 21.63
+      },
+      "unverified_schools": [],
+      "tagline": "Sentra Pendidikan Dasar, Permukiman Padat & Niaga Jalan Raya",
+      "deskripsi": "Desa Binorong berada di lintasan strategis koridor utama Kecamatan Bawang dengan jumlah bangunan mencapai 1.792 unit dan penduduk 5.343 jiwa. Fasilitas pendidikan tersebar merata mulai PAUD/RA/TK hingga SDIT dan tiga SD Negeri.",
+      "potensi": "Perdagangan ritel & kuliner sepanjang jalan provinsi/kabupaten, layanan pendidikan dasar, serta pertanian dataran rendah.",
+      "alamat_kantor": "Desa Binorong, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Overture Places, Kemendikdasmen"
+    },
+    {
+      "nama": "Blambangan",
+      "slug": "blambangan",
+      "kode_kd": "33.04.05.2016",
+      "populasi": 6252,
+      "luas_ha": 343.79,
+      "centroid_lon": 109.641582,
+      "centroid_lat": -7.39342,
+      "bbox": [
+        109.631033,
+        -7.401822,
+        109.652114,
+        -7.379643
+      ],
+      "bangunan_count": 1853,
+      "points_count": 36,
+      "road_km_total": 23.36,
+      "road_km_json": {
+        "provinsi": 3.02,
+        "kabupaten": 2.6,
+        "desa": 3.4,
+        "lingkungan": 14.34,
+        "total": 23.36
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852361",
+          "nama": "KB AISYIYAH II",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "PRAMUKA",
+          "desa": "Blambangan",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4893399, 109.6209902) berada di luar poligon Desa Blambangan (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69852258",
+          "nama": "KB BE EXCELLENT",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "KOMPLEK PERUM KARANGSEMI RT 05 RW 05 BLAMBANGAN",
+          "desa": "Blambangan",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4436114, 109.6322435) berada di luar poligon Desa Blambangan (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Pusat Olahraga, Wisata Alam D'Kuwondogiri & Pendidikan Menengah",
+      "deskripsi": "Desa Blambangan memiliki populasi besar (6.252 jiwa) dengan jaringan fasilitas umum, wisata, serta sekolah unggulan seperti SMP Negeri 1 Bawang dan kawasan perbukitan/wisata D'Kuwondogiri.",
+      "potensi": "Pariwisata desa & ruang terbuka (D'Kuwondogiri), kuliner dan penginapan, sentra pendidikan menengah, dan usaha mikro permukiman.",
+      "alamat_kantor": "Desa Blambangan, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, OpenStreetMap, Overture Places, Kemendikdasmen"
+    },
+    {
+      "nama": "Depok",
+      "slug": "depok",
+      "kode_kd": "33.04.05.2007",
+      "populasi": 1053,
+      "luas_ha": 165.99,
+      "centroid_lon": 109.6234,
+      "centroid_lat": -7.429794,
+      "bbox": [
+        109.613973,
+        -7.438767,
+        109.628822,
+        -7.422198
+      ],
+      "bangunan_count": 381,
+      "points_count": 3,
+      "road_km_total": 7.3,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 1.63,
+        "desa": 1.35,
+        "lingkungan": 4.32,
+        "total": 7.3
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852354",
+          "nama": "KB RIYADHUS ZAHRA",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "DEPOK RT 04 RW 01",
+          "desa": "Depok",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4345801, 109.6382451) berada di luar poligon Desa Depok (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Desa Agraris Lembah Selatan & Permukiman Tenang Bawang",
+      "deskripsi": "Desa Depok merupakan wilayah agraris di bagian tengah-selatan Kecamatan Bawang dengan luas 165,99 ha dan populasi 1.053 jiwa. Jaringan jalan terhubung menuju Kutayasa, Winong, Watuurip, dan Majalengka.",
+      "potensi": "Pertanian lahan basah & perkebunan rakyat, peternakan skala rumah tangga, dan kuliner tradisional.",
+      "alamat_kantor": "Desa Depok, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "2 Dusun, 2 RW, dan 9 RT (data administratif terverifikasi; poligon spasial RW/RT belum tersedia).",
+      "jumlah_dusun": 2,
+      "jumlah_rw": 2,
+      "jumlah_rt": 9,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, Direktori Wilayah"
+    },
+    {
+      "nama": "Gemuruh",
+      "slug": "gemuruh",
+      "kode_kd": "33.04.05.2017",
+      "populasi": 6389,
+      "luas_ha": 304.7,
+      "centroid_lon": 109.647326,
+      "centroid_lat": -7.402571,
+      "bbox": [
+        109.636079,
+        -7.414073,
+        109.661964,
+        -7.393293
+      ],
+      "bangunan_count": 1658,
+      "points_count": 126,
+      "road_km_total": 31.37,
+      "road_km_json": {
+        "provinsi": 0.69,
+        "kabupaten": 0,
+        "desa": 5.67,
+        "lingkungan": 25.02,
+        "total": 31.37
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69883046",
+          "nama": "KB BUNGA MENTARI",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "Jl Gemuruh",
+          "desa": "Gemuruh",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4525467, 109.6219244) berada di luar poligon Desa Gemuruh (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69852362",
+          "nama": "KB MENTARI PAGI",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "GEMURUH RT 04,RW 10",
+          "desa": "Gemuruh",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4435919, 109.6379741) berada di luar poligon Desa Gemuruh (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Percontohan Data GIS Lengkap hingga Level RW/RT & Pusat UMKM Timuran",
+      "deskripsi": "Desa Gemuruh terletak di bagian timur laut Kecamatan Bawang dengan jumlah penduduk 6.389 jiwa. Wilayah ini menjadi model rujukan spasial paling lengkap dalam portal GIS, mencakup 4 wilayah Kadus (Sireok, Wiragunan, Kesatrian, Kaliwuluh), 10 poligon RW, 38 poligon RT, jaringan jalan RW/RT, irigasi, serta 131 titik lokasi hasil survei lapangan.",
+      "potensi": "Pusat usaha perdagangan & jasa (bengkel, kuliner, konveksi, toko sembako), lembaga pendidikan (SDN 1/3 Gemuruh, MTs Darut Tarbiyah, Korwilcam Dikpora), dan wisata saluran Terowongan Suling.",
+      "alamat_kantor": "Desa Gemuruh, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "4 Kadus (Sireok, Wiragunan, Kesatrian, Kaliwuluh), 10 RW (Rw 01–Rw 10), dan 38 RT terpetakan penuh secara poligonal.",
+      "jumlah_dusun": 4,
+      "jumlah_rw": 10,
+      "jumlah_rt": 38,
+      "rw_polygon_tersedia": true,
+      "rw_detail": [
+        {
+          "rw": "Rw 01",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03",
+            "Rt 04"
+          ],
+          "jumlah_rt": 4
+        },
+        {
+          "rw": "Rw 02",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03"
+          ],
+          "jumlah_rt": 3
+        },
+        {
+          "rw": "Rw 03",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03",
+            "Rt 04"
+          ],
+          "jumlah_rt": 4
+        },
+        {
+          "rw": "Rw 04",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03"
+          ],
+          "jumlah_rt": 3
+        },
+        {
+          "rw": "Rw 05",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03"
+          ],
+          "jumlah_rt": 3
+        },
+        {
+          "rw": "Rw 06",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03",
+            "Rt 04",
+            "Rt 05"
+          ],
+          "jumlah_rt": 5
+        },
+        {
+          "rw": "Rw 07",
+          "rts": [
+            "Rt 01",
+            "Rt 2",
+            "Rt 3",
+            "Rt 4"
+          ],
+          "jumlah_rt": 4
+        },
+        {
+          "rw": "Rw 08",
+          "rts": [
+            "Rt 01",
+            "Rt 2",
+            "Rt 03",
+            "Rt 04",
+            "Rt 05"
+          ],
+          "jumlah_rt": 5
+        },
+        {
+          "rw": "Rw 09",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03",
+            "Rt 04"
+          ],
+          "jumlah_rt": 4
+        },
+        {
+          "rw": "Rw 10",
+          "rts": [
+            "Rt 01",
+            "Rt 02",
+            "Rt 03"
+          ],
+          "jumlah_rt": 3
+        }
+      ],
+      "sumber_profil": "Data Survei Lapangan QGIS2Web Repo Asli (Level RT/RW & 131 Titik)"
+    },
+    {
+      "nama": "Joho",
+      "slug": "joho",
+      "kode_kd": "33.04.05.2013",
+      "populasi": 2567,
+      "luas_ha": 174.16,
+      "centroid_lon": 109.598299,
+      "centroid_lat": -7.404834,
+      "bbox": [
+        109.591076,
+        -7.411695,
+        109.605987,
+        -7.394706
+      ],
+      "bangunan_count": 728,
+      "points_count": 5,
+      "road_km_total": 10.17,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 0,
+        "desa": 0,
+        "lingkungan": 10.17,
+        "total": 10.17
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69911540",
+          "nama": "POS PAUD BUNDA",
+          "jenjang": "SPS",
+          "status": "SWASTA",
+          "alamat": "JOHO",
+          "desa": "Joho",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4753372, 109.6346029) berada di luar poligon Desa Joho (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Gerbang Barat Kecamatan Bawang & Koridor Niaga Perbatasan",
+      "deskripsi": "Desa Joho menempati sisi paling barat Kecamatan Bawang yang berbatasan langsung dengan Kecamatan Purwanegara/Banjarnegara barat, dengan luas 174,16 ha dan jumlah penduduk 2.567 jiwa.",
+      "potensi": "Perdagangan material dan kebutuhan bangunan di tepi jalan provinsi, layanan kesehatan herbal/agro, serta pertanian padi.",
+      "alamat_kantor": "Desa Joho, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, Overture Places"
+    },
+    {
+      "nama": "Kebondalem",
+      "slug": "kebondalem",
+      "kode_kd": "33.04.05.2002",
+      "populasi": 4374,
+      "luas_ha": 495.54,
+      "centroid_lon": 109.620405,
+      "centroid_lat": -7.472268,
+      "bbox": [
+        109.605125,
+        -7.49164,
+        109.639949,
+        -7.457852
+      ],
+      "bangunan_count": 815,
+      "points_count": 5,
+      "road_km_total": 19.52,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 0.57,
+        "desa": 9.29,
+        "lingkungan": 9.66,
+        "total": 19.52
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852347",
+          "nama": "DARUL ULUM",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "MAWAR RT.02,RW.4",
+          "desa": "Kebondalem",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4941759, 109.6136545) berada di luar poligon Desa Kebondalem (terdeteksi di Wanadri) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69852350",
+          "nama": "KB NANDA RAHAYU",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "PETIR",
+          "desa": "Kebondalem",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4365159, 109.6340444) berada di luar poligon Desa Kebondalem (terdeteksi di Watuurip) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "60710714",
+          "nama": "MIS MAARIF KEBONDALEM",
+          "jenjang": "MI",
+          "status": "SWASTA",
+          "alamat": "JL.KALIPELUSAN RT 1 RW 6",
+          "desa": "Kebondalem",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4661, 109.629) berada di luar poligon Desa Kebondalem (terdeteksi di Wiramastra) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Wilayah Perbukitan Selatan Terluas dengan Potensi Agroforestri",
+      "deskripsi": "Desa Kebondalem berada di ujung selatan Kecamatan Bawang dengan bentang perbukitan hijau seluas 495,54 ha (7,92 km² wilayah administratif perbukitan) dan melayani pendidikan wilayah selatan melalui SMP Negeri 5 Bawang serta 3 SD Negeri.",
+      "potensi": "Pertanian hortikultura & perkebunan kayu rakyat (hutan & kebun campuran), hasil bumi perbukitan selatan, serta wisata alam perbukitan.",
+      "alamat_kantor": "Desa Kebondalem, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Terdiri atas 5 Dusun; rincian poligon RW/RT belum tersedia pada data spasial.",
+      "jumlah_dusun": 5,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, Wikidata, Wikipedia"
+    },
+    {
+      "nama": "Kutayasa",
+      "slug": "kutayasa",
+      "kode_kd": "33.04.05.2005",
+      "populasi": 1926,
+      "luas_ha": 379.16,
+      "centroid_lon": 109.607787,
+      "centroid_lat": -7.435728,
+      "bbox": [
+        109.603083,
+        -7.449526,
+        109.619685,
+        -7.417996
+      ],
+      "bangunan_count": 1010,
+      "points_count": 6,
+      "road_km_total": 19.77,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 3.21,
+        "desa": 2.44,
+        "lingkungan": 14.13,
+        "total": 19.77
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69906384",
+          "nama": "Pos PAUD Tunas Bangsa",
+          "jenjang": "SPS",
+          "status": "SWASTA",
+          "alamat": "Kutayasa",
+          "desa": "Kutayasa",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.38785, 109.6357446) berada di luar poligon Desa Kutayasa (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351972",
+          "nama": "TK PGRI KUTAYASA",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "DESA KUTAYASA",
+          "desa": "Kutayasa",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4924, 109.608) berada di luar poligon Desa Kutayasa (terdeteksi di Wanadri) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Desa Produktif Pertanian & Kreativitas Kerajinan UMKM",
+      "deskripsi": "Desa Kutayasa membentang seluas 379,16 ha di sektor barat daya Kecamatan Bawang dengan 1.010 bangunan dan penduduk 1.926 jiwa, didukung jaringan jalan desa dan lingkungan hampir 20 km.",
+      "potensi": "Usaha kerajinan hantaran/florist lokal, produksi kuliner tradisional, dan hamparan lahan pertanian sawah serta kebun.",
+      "alamat_kantor": "Desa Kutayasa, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, OpenStreetMap, Kemendikdasmen, Overture Places"
+    },
+    {
+      "nama": "Majalengka",
+      "slug": "majalengka",
+      "kode_kd": "33.04.05.2003",
+      "populasi": 3776,
+      "luas_ha": 629.3,
+      "centroid_lon": 109.636581,
+      "centroid_lat": -7.444676,
+      "bbox": [
+        109.611979,
+        -7.46071,
+        109.653418,
+        -7.433911
+      ],
+      "bangunan_count": 1298,
+      "points_count": 14,
+      "road_km_total": 22.76,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 8.21,
+        "desa": 1.24,
+        "lingkungan": 13.31,
+        "total": 22.76
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852349",
+          "nama": "KB AL-IRSYAD",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "MAJALANGU RT 3 RW 7",
+          "desa": "Majalengka",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.3833856, 109.6532397) berada di luar poligon Desa Majalengka (terdeteksi di Pucang) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69883039",
+          "nama": "KB. AL-HUDA",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "KARANGGANDUL RT 01 RW 04",
+          "desa": "Majalengka",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4066792, 109.6648504) berada di luar poligon Desa Majalengka (terdeteksi di Pucang) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351973",
+          "nama": "TK PERTIWI 2 MAJALENGKA",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "MAJALENGKA",
+          "desa": "Majalengka",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4232943, 109.6233503) berada di luar poligon Desa Majalengka (terdeteksi di Depok) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351970",
+          "nama": "TK PERTIWI MAJALENGKA",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "JL. RAYA MAJALENGKA",
+          "desa": "Majalengka",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4051679, 109.6112887) berada di luar poligon Desa Majalengka (terdeteksi di Binorong) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "60710712",
+          "nama": "MI COKROAMINOTO 02 MAJALENGKA",
+          "jenjang": "MI",
+          "status": "SWASTA",
+          "alamat": "Jalan Wiradrana RT 01 RW 10",
+          "desa": "Majalengka",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.393062, 109.63565) berada di luar poligon Desa Majalengka (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Desa Terluas di Kecamatan Bawang & Poros Pendidikan Tengah-Selatan",
+      "deskripsi": "Dengan luas wilayah 629,30 ha, Desa Majalengka adalah desa terluas di Kecamatan Bawang. Desa ini memiliki SMP Negeri 3 Bawang, jaringan madrasah Al Fatah & Cokroaminoto, Kantor Desa Majalengka, dan akses perbukitan ke arah Kebondalem.",
+      "potensi": "Agroforestri & perkebunan luas, sentra pendidikan wilayah selatan (SMP Negeri 3 Bawang), serta usaha perdagangan dan jasa desa.",
+      "alamat_kantor": "Desa Majalengka, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, OpenStreetMap, Overture Places"
+    },
+    {
+      "nama": "Mantrianom",
+      "slug": "mantrianom",
+      "kode_kd": "33.04.05.2011",
+      "populasi": 5487,
+      "luas_ha": 323.18,
+      "centroid_lon": 109.630712,
+      "centroid_lat": -7.405963,
+      "bbox": [
+        109.614884,
+        -7.412808,
+        109.64446,
+        -7.397652
+      ],
+      "bangunan_count": 1779,
+      "points_count": 33,
+      "road_km_total": 18.91,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 2.47,
+        "desa": 2.41,
+        "lingkungan": 14.04,
+        "total": 18.91
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852357",
+          "nama": "KB KI HADJAR DEWANTARA",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "BANAGARA",
+          "desa": "Mantrianom",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.3845241, 109.622014) berada di luar poligon Desa Mantrianom (terdeteksi di luar kecamatan) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351964",
+          "nama": "TK PERTIWI MANTRIANOM",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "BANJARSARI",
+          "desa": "Mantrianom",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4161476, 109.6061595) berada di luar poligon Desa Mantrianom (terdeteksi di Binorong) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Pusat Pemerintahan Kecamatan, Pesantren & Cagar Sejarah Perkeretaapian",
+      "deskripsi": "Desa Mantrianom adalah simpul pemerintahan, pendidikan keagamaan, dan sejarah di Kecamatan Bawang. Di desa ini terdapat Pondok Pesantren dan STAI Tanbihul Ghofilin, Koramil 10/Bawang, KUA Kecamatan Bawang, Stasiun Nonaktif Mantrianom, dan layanan 18 titik pendidikan terpetakan.",
+      "potensi": "Pendidikan tinggi dan pesantren (STAI Tanbihul Ghofilin), pusat jasa perdagangan, kuliner & penginapan sepanjang jalur utama Mantrianom.",
+      "alamat_kantor": "Desa Mantrianom, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "8 RW dan 29 RT terverifikasi dari portal resmi mantrianom-banjarnegara.desa.id; poligon spasial RW/RT belum tersedia.",
+      "jumlah_dusun": null,
+      "jumlah_rw": 8,
+      "jumlah_rt": 29,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Portal Resmi mantrianom-banjarnegara.desa.id, Kemendikdasmen, Wikidata"
+    },
+    {
+      "nama": "Masaran",
+      "slug": "masaran",
+      "kode_kd": "33.04.05.2009",
+      "populasi": 3151,
+      "luas_ha": 380.14,
+      "centroid_lon": 109.64701,
+      "centroid_lat": -7.417944,
+      "bbox": [
+        109.633671,
+        -7.428151,
+        109.6596,
+        -7.408253
+      ],
+      "bangunan_count": 1290,
+      "points_count": 8,
+      "road_km_total": 18.07,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 4.5,
+        "desa": 3.67,
+        "lingkungan": 9.89,
+        "total": 18.07
+      },
+      "unverified_schools": [
+        {
+          "npsn": "20351966",
+          "nama": "TK PERTIWI MASARAN",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "JL. RAYA KEBONDALEM KM 3",
+          "desa": "Masaran",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4023197, 109.5961402) berada di luar poligon Desa Masaran (terdeteksi di Joho) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Kawasan Ritel Modern, Pertanian Beririgasi & Penghubung Selatan",
+      "deskripsi": "Desa Masaran terletak di sebelah selatan Pucang dan Gemuruh dengan jumlah penduduk 3.151 jiwa dan 1.290 bangunan. Koridor jalannya mendukung aktivitas ekonomi warga antara wilayah Bawang timur dan perbukitan.",
+      "potensi": "Ritel dan distribusi kebutuhan rumah tangga, jasa kelistrikan & komunikasi, perikanan air tawar, serta pertanian sawah.",
+      "alamat_kantor": "Desa Masaran, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Overture Places, Kemendikdasmen"
+    },
+    {
+      "nama": "Pucang",
+      "slug": "pucang",
+      "kode_kd": "33.04.05.2018",
+      "populasi": 6838,
+      "luas_ha": 375.52,
+      "centroid_lon": 109.661619,
+      "centroid_lat": -7.398544,
+      "bbox": [
+        109.649745,
+        -7.412298,
+        109.670274,
+        -7.382323
+      ],
+      "bangunan_count": 2432,
+      "points_count": 57,
+      "road_km_total": 28.55,
+      "road_km_json": {
+        "provinsi": 0.83,
+        "kabupaten": 4.3,
+        "desa": 4.19,
+        "lingkungan": 19.23,
+        "total": 28.55
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69883056",
+          "nama": "KB. BINA NUSANTARA",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "JL. Raya Pucang Km 03 No. 46 RT 02 RW 01",
+          "desa": "Pucang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4338641, 109.6114757) berada di luar poligon Desa Pucang (terdeteksi di Kutayasa) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69883051",
+          "nama": "KB.INTAN PERSADA",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "KEMUSUK",
+          "desa": "Pucang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4618653, 109.6207975) berada di luar poligon Desa Pucang (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "K5650630",
+          "nama": "LKP Thufel",
+          "jenjang": "Kursus",
+          "status": "SWASTA",
+          "alamat": "Jl. Raya Pucang No 04 Rt 01/01 Desa Pucang Kec Bawang, Kab Banjarnegara, Jawa Te",
+          "desa": "Pucang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat belum tersedia di Kemendikdasmen"
+        },
+        {
+          "npsn": "P2965190",
+          "nama": "PKBM BINA NUSANTARA",
+          "jenjang": "PKBM",
+          "status": "SWASTA",
+          "alamat": "DESA PUCANG RT.01 RW.01",
+          "desa": "Pucang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.3908, 109.6277) berada di luar poligon Desa Pucang (terdeteksi di Bandingan) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Desa Berpenduduk Terbesar, Kampus Sekolah Menengah & Pasar Rakyat",
+      "deskripsi": "Desa Pucang adalah desa dengan jumlah penduduk terbesar di Kecamatan Bawang (6.838 jiwa) dan 2.432 bangunan. Kawasan ini menjadi klaster sekolah menengah tingkat kabupaten (SMA Negeri 1 Bawang, SMK Negeri 1 Bawang, MAN 1 Banjarnegara, SMP Negeri 2 Bawang), Pasar Pucang, serta 59 lokasi fasilitas terpetakan.",
+      "potensi": "Pasar tradisional Pucang, ekosistem pelajar & kos/kuliner sekitar klaster SMA/SMK/MAN, layanan sosial pemerintah provinsi, serta sektor jasa modern.",
+      "alamat_kantor": "Desa Pucang, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, OpenStreetMap, Overture Places"
+    },
+    {
+      "nama": "Serang",
+      "slug": "serang",
+      "kode_kd": "33.04.05.2010",
+      "populasi": 1328,
+      "luas_ha": 142.69,
+      "centroid_lon": 109.635104,
+      "centroid_lat": -7.423447,
+      "bbox": [
+        109.626272,
+        -7.428233,
+        109.642471,
+        -7.415267
+      ],
+      "bangunan_count": 358,
+      "points_count": 3,
+      "road_km_total": 7.14,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 0.5,
+        "desa": 1.98,
+        "lingkungan": 4.66,
+        "total": 7.14
+      },
+      "unverified_schools": [
+        {
+          "npsn": "20351967",
+          "nama": "TK PERTIWI SERANG",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "DESA SERANG",
+          "desa": "Serang",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.3912764, 109.6458288) berada di luar poligon Desa Serang (terdeteksi di Blambangan) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Desa Asri Koridor Barat Daya & Sentra Usaha Pangan Ringan",
+      "deskripsi": "Desa Serang memiliki luas 142,69 ha dengan 358 bangunan dan jumlah penduduk 1.328 jiwa, berada di sebelah barat daya yang tenang serta terhubung dengan Joho, Binorong, dan Kutayasa.",
+      "potensi": "Produksi pangan olahan rumah tangga (IKM camilan lokal), pertanian pangan, dan ketahanan lingkungan pedesaan.",
+      "alamat_kantor": "Desa Serang, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "2 Dusun, 4 RW, dan 11 RT (data administratif terverifikasi; poligon spasial RW/RT belum tersedia).",
+      "jumlah_dusun": 2,
+      "jumlah_rw": 4,
+      "jumlah_rt": 11,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, Direktori Wilayah"
+    },
+    {
+      "nama": "Wanadri",
+      "slug": "wanadri",
+      "kode_kd": "33.04.05.2001",
+      "populasi": 4810,
+      "luas_ha": 629.2,
+      "centroid_lon": 109.612133,
+      "centroid_lat": -7.477076,
+      "bbox": [
+        109.601809,
+        -7.503483,
+        109.623599,
+        -7.458927
+      ],
+      "bangunan_count": 1381,
+      "points_count": 7,
+      "road_km_total": 24.43,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 6.8,
+        "desa": 5.63,
+        "lingkungan": 12,
+        "total": 24.43
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852345",
+          "nama": "KB AL FARROS",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "WANADRI",
+          "desa": "Wanadri",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.473316, 109.633063) berada di luar poligon Desa Wanadri (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "69852346",
+          "nama": "KB. AL-ASKAR",
+          "jenjang": "KB",
+          "status": "SWASTA",
+          "alamat": "SILANGIT",
+          "desa": "Wanadri",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4458251, 109.6243653) berada di luar poligon Desa Wanadri (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351971",
+          "nama": "TK PERTIWI WANADRI",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "DESA WANADRI",
+          "desa": "Wanadri",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4491916, 109.6340535) berada di luar poligon Desa Wanadri (terdeteksi di Majalengka) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "60710713",
+          "nama": "MIS AL HUDA WANADRI",
+          "jenjang": "MI",
+          "status": "SWASTA",
+          "alamat": "JL. KARANG PUCUNG DESA WANADRI",
+          "desa": "Wanadri",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4598, 109.6111) berada di luar poligon Desa Wanadri (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20304071",
+          "nama": "SD Negeri 4 Wanadri",
+          "jenjang": "SD",
+          "status": "NEGERI",
+          "alamat": "Dusun Kalilandak",
+          "desa": "Wanadri",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4859, 109.619) berada di luar poligon Desa Wanadri (terdeteksi di Kebondalem) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "K5669941",
+          "nama": "LKP Penyangga So Seishun",
+          "jenjang": "Kursus",
+          "status": "SWASTA",
+          "alamat": "Desa Pucang RT.004, RW.001, Kecamatan Bawang, Kabupaten Banjarnegara, Jawa Tenga",
+          "desa": "Wanadri",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat belum tersedia di Kemendikdasmen"
+        }
+      ],
+      "tagline": "Desa Terbesar Bagian Barat Daya, Pasar Wanadri & Puskesmas Bawang 2",
+      "deskripsi": "Desa Wanadri memiliki wilayah luas sebesar 629,20 ha (terbesar kedua di Kecamatan Bawang) dengan populasi 4.810 jiwa. Wilayah ini memiliki fasilitas publik penting yakni Pasar Wanadri, UPT Puskesmas Bawang 2, dan tiga SD Negeri.",
+      "potensi": "Pusat perdagangan rakyat wilayah barat daya (Pasar Wanadri), pelayanan kesehatan primer (Puskesmas Bawang 2), kehutanan & kebun kayu.",
+      "alamat_kantor": "Desa Wanadri, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, Overture Places"
+    },
+    {
+      "nama": "Watuurip",
+      "slug": "watuurip",
+      "kode_kd": "33.04.05.2008",
+      "populasi": 1290,
+      "luas_ha": 343.51,
+      "centroid_lon": 109.635761,
+      "centroid_lat": -7.431118,
+      "bbox": [
+        109.626483,
+        -7.445963,
+        109.644761,
+        -7.42425
+      ],
+      "bangunan_count": 571,
+      "points_count": 4,
+      "road_km_total": 10.02,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 1.4,
+        "desa": 3.29,
+        "lingkungan": 5.32,
+        "total": 10.02
+      },
+      "unverified_schools": [
+        {
+          "npsn": "70057980",
+          "nama": "TK TAKHFIDZ AZ-ZAHRA WATUURIP",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "Desa Watuurip RT.003 RW.003",
+          "desa": "Watuurip",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat belum tersedia di Kemendikdasmen"
+        }
+      ],
+      "tagline": "Lanskap Bukit Gunung Wadastumpang & Agro Pedesaan Asri",
+      "deskripsi": "Desa Watuurip terletak di kaki perbukitan tenggara dengan luas 343,51 ha dan memiliki titik alam Gunung Wadastumpang serta akses jalan penghubung ke Masaran, Majalengka, dan Pagedongan.",
+      "potensi": "Wisata alam bukit Gunung Wadastumpang, agroforestri, perkebunan buah & kelapa, serta budidaya pertanian lereng.",
+      "alamat_kantor": "Desa Watuurip, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "2 Dusun (Krajan dan Binangun), 4 RW, dan 11 RT (data administratif terverifikasi; poligon spasial RW/RT belum tersedia).",
+      "jumlah_dusun": 2,
+      "jumlah_rw": 4,
+      "jumlah_rt": 11,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, OpenStreetMap, Kemendikdasmen, Direktori Wilayah"
+    },
+    {
+      "nama": "Winong",
+      "slug": "winong",
+      "kode_kd": "33.04.05.2006",
+      "populasi": 3068,
+      "luas_ha": 282.88,
+      "centroid_lon": 109.622594,
+      "centroid_lat": -7.415962,
+      "bbox": [
+        109.611354,
+        -7.424782,
+        109.635596,
+        -7.406729
+      ],
+      "bangunan_count": 1053,
+      "points_count": 8,
+      "road_km_total": 16.25,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 2.94,
+        "desa": 4.89,
+        "lingkungan": 8.42,
+        "total": 16.25
+      },
+      "unverified_schools": [
+        {
+          "npsn": "69852522",
+          "nama": "POS PAUD AL KHUSNA",
+          "jenjang": "SPS",
+          "status": "SWASTA",
+          "alamat": "WINONG RT.01 RW.04",
+          "desa": "Winong",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.410156, 109.631997) berada di luar poligon Desa Winong (terdeteksi di Mantrianom) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351968",
+          "nama": "TK PERTIWI WINONG",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "JL. RAYA WINONG",
+          "desa": "Winong",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4244399, 109.6275585) berada di luar poligon Desa Winong (terdeteksi di Depok) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351969",
+          "nama": "TK PGRI WINONG",
+          "jenjang": "TK",
+          "status": "SWASTA",
+          "alamat": "KALIURANG",
+          "desa": "Winong",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4164764, 109.6114883) berada di luar poligon Desa Winong (terdeteksi di Binorong) sehingga tidak ditampilkan di peta."
+        },
+        {
+          "npsn": "20351046",
+          "nama": "SMP NEGERI 4 SATU ATAP BAWANG",
+          "jenjang": "SMP",
+          "status": "NEGERI",
+          "alamat": "Kec. Bawang",
+          "desa": "Winong",
+          "status_koordinat": "belum_terverifikasi",
+          "catatan": "Koordinat Kemendikdasmen (-7.4076, 109.6214) berada di luar poligon Desa Winong (terdeteksi di Mantrianom) sehingga tidak ditampilkan di peta."
+        }
+      ],
+      "tagline": "Desa Wisata Lodrajaya & Sentra Kerajinan Bambu–Pertanian",
+      "deskripsi": "Desa Winong menempati area seluas 282,88 ha dengan jumlah penduduk 3.068 jiwa dan 1.053 bangunan. Terletak strategis di jalur tengah Kecamatan Bawang, Balai Desa Winong menjadi penggerak berbagai kegiatan kemasyarakatan dan desa wisata.",
+      "potensi": "Pengembangan Desa Wisata (Lodrajaya), pelestarian budaya dan seni lokal, pertanian padi & palawija, serta kerajinan warga.",
+      "alamat_kantor": "Desa Winong, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "3 Dusun, 6 RW, dan 22 RT (data administratif terverifikasi; poligon spasial RW/RT belum tersedia).",
+      "jumlah_dusun": 3,
+      "jumlah_rw": 6,
+      "jumlah_rt": 22,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Maptons (Balai Desa), Kemendikdasmen, Direktori Wilayah"
+    },
+    {
+      "nama": "Wiramastra",
+      "slug": "wiramastra",
+      "kode_kd": "33.04.05.2004",
+      "populasi": 3431,
+      "luas_ha": 377.37,
+      "centroid_lon": 109.614836,
+      "centroid_lat": -7.45682,
+      "bbox": [
+        109.602008,
+        -7.469393,
+        109.630548,
+        -7.442851
+      ],
+      "bangunan_count": 1048,
+      "points_count": 10,
+      "road_km_total": 16.86,
+      "road_km_json": {
+        "provinsi": 0,
+        "kabupaten": 2.54,
+        "desa": 0.64,
+        "lingkungan": 13.68,
+        "total": 16.86
+      },
+      "unverified_schools": [],
+      "tagline": "Lembaga Pendidikan Madrasah Unggulan & Wilayah Pertanian Selatan",
+      "deskripsi": "Desa Wiramastra membentang seluas 377,37 ha di jalur menuju Kebondalem dengan 1.048 bangunan dan 3.431 penduduk. Sektor pendidikan keagamaan sangat menonjol dengan hadirnya MIN 2 Banjarnegara, MA Maarif Bawang, serta beberapa TK/RA.",
+      "potensi": "Pendidikan madrasah (MIN 2 Banjarnegara & MA Maarif), komoditas pertanian dan hasil kebun selatan, serta UMKM rumah tangga.",
+      "alamat_kantor": "Desa Wiramastra, Kec. Bawang, Kab. Banjarnegara 53471",
+      "dusun_info": "Data rinci jumlah Dusun/RW/RT belum tersedia di repositori GIS maupun sumber terbuka yang terverifikasi.",
+      "jumlah_dusun": null,
+      "jumlah_rw": null,
+      "jumlah_rt": null,
+      "rw_polygon_tersedia": false,
+      "rw_detail": null,
+      "sumber_profil": "GIS Repo Kec. Bawang, Kemendikdasmen, Wikidata, OpenStreetMap"
+    }
+  ],
+  "news": [
+    {
+      "judul": "Peluncuran Portal Informasi Wilayah & Peta GIS Bertingkat 5 Level Kecamatan Bawang",
+      "kategori": "Sistem Informasi Wilayah",
+      "ringkasan": "Peta GIS Kecamatan Bawang mengintegrasikan 18 desa dengan tampilan bertingkat dari batas kecamatan, batas desa, batas RW/RT, hingga 21.462 bangunan dan 381 fasilitas terverifikasi.",
+      "konten": "Portal GIS Kecamatan Bawang menyajikan data geospasial terstruktur dengan hierarki tampilan Kecamatan -> Desa -> RW -> RT -> Detail Lokasi. Pengguna dapat menelusuri sebaran fasilitas pendidikan (Kemendikdasmen & OSM), kesehatan, pemerintahan, ibadah, ekonomi, kuliner, jasa, serta jaringan jalan provinsi, kabupaten, desa, dan lingkungan di seluruh 18 desa.",
+      "desa_terkait": "Semua Desa",
+      "sumber": "Portal GIS Kecamatan Bawang",
+      "tanggal_publikasi": "2026-12-29",
+      "is_pinned": 1
+    },
+    {
+      "judul": "Kepala Desa Bawang Dorong Pengembangan Desa Pintar (Smart Village)",
+      "kategori": "Pemerintahan Desa",
+      "ringkasan": "Pemerintah Desa Bawang berkomitmen memanfaatkan teknologi digital untuk tata kelola administrasi, transparansi data wilayah, dan pelayanan masyarakat berbasis informasi desa.",
+      "konten": "Artikel resmi portal Desa Bawang (desabawang.id) menyoroti arah pembangunan Desa Bawang menuju konsep Smart Village guna mempermudah akses layanan publik, pemetaan potensi desa di Dusun Tegal Rejo, Danakerta, dan Mrica, serta keterbukaan informasi warga.",
+      "desa_terkait": "Bawang",
+      "sumber": "desabawang.id",
+      "tanggal_publikasi": "2026-08-14",
+      "is_pinned": 0
+    },
+    {
+      "judul": "Desa Bawang Raih Juara 1 Lomba 3 Pilar Tingkat Polres Banjarnegara",
+      "kategori": "Prestasi Wilayah",
+      "ringkasan": "Sinergi Kepala Desa, Bhabinkamtibmas, dan Babinsa mengantarkan Desa Bawang meraih Juara 1 dalam penilaian 3 Pilar tingkat Kabupaten Banjarnegara.",
+      "konten": "Berdasarkan publikasi resmi desabawang.id, kolaborasi aparatur desa bersama unsur TNI-Polri dalam menjaga ketertiban masyarakat, kesiapsiagaan lingkungan, serta penyelesaian persoalan warga berhasil memperoleh apresiasi terbaik dari Polres Banjarnegara.",
+      "desa_terkait": "Bawang",
+      "sumber": "desabawang.id",
+      "tanggal_publikasi": "2026-07-30",
+      "is_pinned": 0
+    },
+    {
+      "judul": "Pembaruan Data Profil Masyarakat Desa Mantrianom: 5.309 Jiwa & 1.784 KK",
+      "kategori": "Statistik Kependudukan",
+      "ringkasan": "Data demografi Desa Mantrianom mencatat 2.660 penduduk laki-laki, 2.649 perempuan, serta struktur kelembagaan wilayah yang terdiri atas 8 RW dan 29 RT.",
+      "konten": "Bersumber dari mantrianom-banjarnegara.desa.id, susunan administrasi Desa Mantrianom terbagi menjadi 8 RW dan 29 RT yang aktif menggerakkan pelayanan kependudukan, keamanan lingkungan, serta pemberdayaan lembaga kemasyarakatan desa.",
+      "desa_terkait": "Mantrianom",
+      "sumber": "mantrianom-banjarnegara.desa.id",
+      "tanggal_publikasi": "2026-01-05",
+      "is_pinned": 0
+    },
+    {
+      "judul": "Pemerataan Titik Satuan Pendidikan di 18 Desa Menggunakan Validasi Batas Kemendikdasmen",
+      "kategori": "Pendidikan & Data Spasial",
+      "ringkasan": "Sebanyak 137 satuan pendidikan dari PAUD, SD/MI, SMP/MTs hingga SMA/SMK/MA diverifikasi posisinya terhadap batas poligon masing-masing desa di Kecamatan Bawang.",
+      "konten": "Untuk menjaga keakuratan peta wilayah, koordinat sekolah dari referensi data Kemendikdasmen diperiksa terhadap poligon batas 18 desa. Sekolah yang titik koordinatnya berada di luar batas desa tercatat secara transparan pada daftar evaluasi koordinat belum terverifikasi agar tidak menampilkan lokasi yang keliru pada peta.",
+      "desa_terkait": "Semua Desa",
+      "sumber": "Kemendikdasmen & Validasi GIS",
+      "tanggal_publikasi": "2026-12-20",
+      "is_pinned": 1
+    },
+    {
+      "judul": "Pemetaan Jaringan Jalan Provinsi, Kabupaten & Jalan Lingkungan di Wilayah Selatan",
+      "kategori": "Infrastruktur & Akses",
+      "ringkasan": "Integrasi data jalan Overture dan OpenStreetMap melengkapi koridor akses antar-desa seperti Majalengka, Kebondalem, Wiramastra, Wanadri, Watuurip, dan Winong.",
+      "konten": "Sebanyak 2.578 segmen jalan terpetakan di Kecamatan Bawang mencakup ruas Jalan Provinsi jalur utama utara, jalan kabupaten penghubung wilayah selatan dan barat daya, jalan poros desa, hingga jalan lingkungan permukiman yang mengikuti bentuk tikungan dan persimpangan sebenarnya.",
+      "desa_terkait": "Semua Desa",
+      "sumber": "QGIS2Web & OpenStreetMap",
+      "tanggal_publikasi": "2026-12-18",
+      "is_pinned": 0
+    }
+  ]
+}
